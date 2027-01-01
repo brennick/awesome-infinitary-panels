@@ -79,8 +79,9 @@ function readme(catalog) {
   const entry = (panel) => {
     const links = linksOf(panel);
     const summary = /[.!?]$/.test(panel.summary) ? panel.summary : `${panel.summary}.`;
-    const details = site ? ` · [Details](${site}#panel-${panel.slug})` : "";
-    return `- [${md(panel.name)}](${links.repository}) - ${md(summary)} By [${md(panel.author)}](${links.author}) · [${panel.license.spdx} license](${links.license})${details}`;
+    // The space before each dot does not break, so a wrapped line never starts with one.
+    const details = site ? `&nbsp;· [Details](${site}#panel-${panel.slug})` : "";
+    return `- [${md(panel.name)}](${links.repository}) - ${md(summary)} By [${md(panel.author)}](${links.author})&nbsp;· [${panel.license.spdx}](${links.license})${details}`;
   };
   const pointer = site
     ? ` **Details** beside an entry opens its declared access, requirements, checked version and installation steps in the [searchable directory](${site}).`
