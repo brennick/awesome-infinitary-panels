@@ -15,7 +15,7 @@ test("ask: a README entry is one line with the linked repository, summary, autho
   const lines = outputs(reviewed(), read)["README.md"].split("\n");
   assert.equal(
     lines.find((line) => line.startsWith("- [Calm]")),
-    `- [Calm](${CALM}) - A Pomodoro focus timer and a guided 4\\-7\\-8 breathing exercise. By [yelenplays](https://github.com/yelenplays)&nbsp;· [MIT](${CALM_FILES}/LICENSE)&nbsp;· [Details](https://brennick.github.io/awesome-infinitary-panels/#panel-calm)`,
+    `- [Calm](${CALM}) - A Pomodoro focus timer and a guided 4\\-7\\-8 breathing exercise. By&nbsp;[yelenplays](https://github.com/yelenplays)&nbsp;·&nbsp;[MIT](${CALM_FILES}/LICENSE)&nbsp;·&nbsp;[Details](https://brennick.github.io/awesome-infinitary-panels/#panel-calm)`,
   );
 });
 
