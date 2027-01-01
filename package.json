@@ -1,0 +1,17 @@
+{
+  "name": "awesome-infinitary-panels",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "verify": "node scripts/verify.mjs",
+    "intake": "node scripts/intake.mjs",
+    "updates": "node scripts/updates.mjs",
+    "refresh": "node scripts/refresh.mjs",
+    "links": "node scripts/links.mjs",
+    "serve": "node scripts/serve.mjs"
+  }
+}

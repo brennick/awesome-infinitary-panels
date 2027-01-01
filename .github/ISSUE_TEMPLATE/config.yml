@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Share a panel with Community
+    url: https://github.com/infinitary-labs/infinitary-apps/tree/registry#list-a-panel-or-runbook
+    about: New Community listings go to Infinitary's registry.

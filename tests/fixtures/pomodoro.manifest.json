@@ -1,0 +1,14 @@
+{
+  "api": 2,
+  "name": "zachuri",
+  "title": "Pomodoro",
+  "version": "1.0.0",
+  "placement": {
+    "x": "left",
+    "y": "bottom"
+  },
+  "size": "content",
+  "presence": {
+    "always": true
+  }
+}
