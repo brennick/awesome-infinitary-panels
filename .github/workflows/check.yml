@@ -2,7 +2,10 @@ name: Check
 on:
   push:
   # Runs the base branch's workflow and code. A pull request is only ever read
-  # as data: its branch is never checked out.
+  # as data: its branch is never checked out. GitHub blocks this event in public
+  # repositories; an Actions policy allows it, and push, for this file alone. So
+  # never run a pull request's content here, or give this file a secret or write
+  # access.
   pull_request_target:
 permissions:
   contents: read
@@ -18,18 +21,22 @@ jobs:
         run: npm test && npm run check
       - if: github.event_name == 'pull_request_target'
         env:
-          NUMBER: ${{ github.event.pull_request.number }}
           BASE: ${{ github.event.pull_request.base.sha }}
+          PULL: ${{ github.event.pull_request.head.sha }}
         run: |
-          git fetch --no-tags origin "$BASE" "refs/pull/$NUMBER/head"
-          head=$(git rev-parse FETCH_HEAD)
+          # The checkout is shallow, and a pull request behind the default branch
+          # has no merge base to compare with until its history is here.
+          git fetch --no-tags --unshallow origin "$BASE" "$PULL"
           status=0
-          git show "$head:data/catalog.json" > "$RUNNER_TEMP/catalog.json"
+          git show "$PULL:data/catalog.json" > "$RUNNER_TEMP/catalog.json"
           node scripts/check.mjs --catalog "$RUNNER_TEMP/catalog.json" || status=1
+          # A file, not a process substitution: bash ignores a failure in the latter.
+          # Renames are off so a renamed submission is listed as a new one.
+          git diff -z --name-only --no-renames --diff-filter=d "$BASE...$PULL" -- data/submissions/ > "$RUNNER_TEMP/paths"
           # Submitted file names are untrusted, so each is read into one fixed name.
           while IFS= read -r -d '' path; do
             case "$path" in *.json) ;; *) continue ;; esac
-            git show "$head:$path" > "$RUNNER_TEMP/submission.json"
+            git show "$PULL:$path" > "$RUNNER_TEMP/submission.json"
             node scripts/check.mjs --submission "$RUNNER_TEMP/submission.json" || status=1
-          done < <(git diff -z --name-only --diff-filter=AM "$BASE...$head" -- data/submissions/)
+          done < "$RUNNER_TEMP/paths"
           exit $status
