@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "repository": null,
+  "repository": "https://github.com/brennick/awesome-infinitary-panels",
   "registry": {
     "revision": "001118345158575929f65d3082d06caa171ef73d",
     "committedAt": "2026-12-31T19:18:22Z"

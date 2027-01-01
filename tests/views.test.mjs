@@ -1,25 +1,90 @@
-// Intent: the approved plan's two views from one catalog, safe and repeatable.
+// Intent: the approved plan's two views from one catalog, safe and repeatable,
+// and the later ask that the README read as a compact Awesome list whose
+// entries lead to the full details on the site.
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
-import { linksOf } from "../src/catalog.mjs";
 import { outputs } from "../src/render.mjs";
 
 const read = (path) => readFileSync(new URL(`../${path}`, import.meta.url), "utf8");
 const reviewed = () => JSON.parse(read("tests/fixtures/catalog.json"));
+const CALM = "https://github.com/yelenplays/infinitary-calm-panel";
+const CALM_FILES = `${CALM}/blob/193f65e7268b9d7f69c5f69904c36a8da70218fc`;
 
-test("plan: README and site carry the same panels, links, versions and licenses", () => {
+test("ask: a README entry is one line with the linked repository, summary, author, license and details", () => {
+  const lines = outputs(reviewed(), read)["README.md"].split("\n");
+  assert.equal(
+    lines.find((line) => line.startsWith("- [Calm]")),
+    `- [Calm](${CALM}) - A Pomodoro focus timer and a guided 4\\-7\\-8 breathing exercise. By [yelenplays](https://github.com/yelenplays) · [MIT license](${CALM_FILES}/LICENSE) · [Details](https://brennick.github.io/awesome-infinitary-panels/#panel-calm)`,
+  );
+});
+
+test("ask: the README is an introduction, linked Contents and one list per category, with no block per panel", () => {
+  const lines = outputs(reviewed(), read)["README.md"].split("\n");
+  assert.deepEqual(lines.filter((line) => line.startsWith("#")), [
+    "# Awesome Infinitary panels [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)",
+    "## Contents",
+    "## Focus and desktop",
+    "## Accounts and usage",
+    "## Computers",
+    "## Work in progress",
+    "## Decisions and delivery",
+    "## Contributing",
+    "## Footnotes",
+  ]);
+  const under = (heading) => {
+    const rest = lines.slice(lines.indexOf(heading) + 1);
+    return rest.slice(0, rest.findIndex((line) => line.startsWith("#"))).filter(Boolean);
+  };
+  assert.deepEqual(under("## Contents"), [
+    "- [Focus and desktop](#focus-and-desktop)",
+    "- [Accounts and usage](#accounts-and-usage)",
+    "- [Computers](#computers)",
+    "- [Work in progress](#work-in-progress)",
+    "- [Decisions and delivery](#decisions-and-delivery)",
+  ]);
+  assert.deepEqual(under("## Computers").map((line) => line.slice(0, line.indexOf("]") + 1)), [
+    "- [Computer load]",
+    "- [Computers]",
+    "- [infinitary\\-panel\\-computers]",
+  ]);
+});
+
+test("ask: the README keeps the review caveats, the check date, the submission link and whose work each panel is", () => {
+  const readme = outputs(reviewed(), read)["README.md"];
+  for (const kept of [
+    "This is an unofficial list. A listing means the license and declared access were read at one commit. It is not a security review or an endorsement: read a panel’s source before you add it.",
+    "26 panels, last checked 2026-12-31. If that date is more than a week old, treat the list as out of date.",
+    "[registry revision 0011183](https://github.com/infinitary-labs/infinitary-apps/tree/001118345158575929f65d3082d06caa171ef73d)",
+    "[Suggest a panel, correct an entry or ask for removal](CONTRIBUTING.md)",
+    "Each panel belongs to its author under the license linked beside it.",
+  ]) assert.ok(readme.includes(kept), kept);
+});
+
+test("ask: README and site list the same panels, and every Details link lands on that panel's card", () => {
   const catalog = reviewed();
   const views = outputs(catalog, read);
-  for (const panel of catalog.panels) {
-    for (const view of [views["README.md"], views["docs/index.html"]]) {
-      assert.ok(view.includes(`id="panel-${panel.slug}"`), panel.slug);
-      for (const [name, link] of Object.entries(linksOf(panel))) assert.ok(view.includes(link), `${panel.slug} ${name}`);
-    }
-  }
-  const linked = (view) => new Set(view.match(/github\.com\/[\w.-]+\/[\w.-]+\/tree\/[0-9a-f]{40}/g)
-    .filter((link) => !link.includes("/infinitary-apps/")));
-  assert.deepEqual(linked(views["README.md"]), linked(views["docs/index.html"]));
+  const found = (view, pattern) => [...view.matchAll(pattern)].map((match) => match[1]).sort();
+  const slugs = catalog.panels.map((panel) => panel.slug).sort();
+  assert.deepEqual(found(views["docs/index.html"], /<article class="panel" id="panel-([\w-]+)"/g), slugs);
+  assert.deepEqual(found(views["README.md"], /\[Details\]\(https:\/\/brennick\.github\.io\/awesome-infinitary-panels\/#panel-([\w-]+)\)$/gm), slugs);
+  assert.deepEqual(
+    found(views["README.md"], /^- \[[^\]]+\]\((https:\/\/github\.com\/[^)]+)\) - /gm),
+    catalog.panels.map((panel) => panel.repository).sort(),
+  );
+});
+
+test("plan: a panel's card on the site links its repository, author, checked source, manifest, license and guide", () => {
+  const page = outputs(reviewed(), read)["docs/index.html"];
+  const card = page.slice(page.indexOf('id="panel-calm"'), page.indexOf('id="panel-clock"'));
+  for (const link of [
+    CALM,
+    "https://github.com/yelenplays",
+    `${CALM}/tree/193f65e7268b9d7f69c5f69904c36a8da70218fc`,
+    `${CALM_FILES}/manifest.json`,
+    `${CALM_FILES}/LICENSE`,
+    `${CALM_FILES}/README.md#add-it-to-infinitary`,
+  ]) assert.ok(card.includes(`href="${link}"`), link);
 });
 
 test("plan: the output depends on the catalog's content, not its order", () => {

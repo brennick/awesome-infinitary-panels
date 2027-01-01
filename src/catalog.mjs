@@ -64,6 +64,13 @@ export function linksOf(panel) {
   };
 }
 
+// GitHub publishes a repository's site at this address unless it sets a custom domain.
+export function siteOf(catalog) {
+  if (!catalog.repository) return null;
+  const [owner, name] = slugOf(catalog.repository).split("/");
+  return `https://${owner.toLowerCase()}.github.io/${name}/`;
+}
+
 export function accessKinds(access) {
   const kinds = [];
   if (access.reads.length || access.sql.length) kinds.push("app-data");
