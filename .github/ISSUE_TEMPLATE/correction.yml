@@ -1,0 +1,13 @@
+name: Correct or remove a listing
+description: For authors, rights holders and readers. Not for security or privacy problems.
+title: "Listing: "
+body:
+  - type: input
+    attributes: { label: Panel, description: Its name or link in the directory }
+    validations: { required: true }
+  - type: dropdown
+    attributes: { label: Request, options: [Correct a fact, Remove it, Report a broken link] }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: What is wrong, description: This is public. Keep sensitive problems out of it. }
+    validations: { required: true }

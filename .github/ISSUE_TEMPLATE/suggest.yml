@@ -1,0 +1,21 @@
+name: Suggest a panel
+description: An independent panel. Community listings go to Infinitary's registry.
+title: "Suggest: "
+body:
+  - type: input
+    attributes: { label: Repository, description: "https://github.com/owner/name" }
+    validations: { required: true }
+  - type: input
+    attributes: { label: Folder, description: Leave empty when the panel is at the top of the repository }
+  - type: input
+    attributes: { label: Version and release tag }
+    validations: { required: true }
+  - type: input
+    attributes: { label: License, description: An OSI-approved license in a LICENSE file }
+    validations: { required: true }
+  - type: input
+    attributes: { label: Installation guide, description: A link into the repository }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: Access, description: What it reads, changes and connects to, and what must be set up first }
+    validations: { required: true }

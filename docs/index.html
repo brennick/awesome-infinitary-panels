@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Awesome Infinitary panels</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="site.css">
+<script src="filter.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#panels">Skip to the panels</a>
+<header>
+<h1>Awesome Infinitary panels</h1>
+<p>Open-source panels for <a href="https://github.com/infinitary-labs/infinitary-apps">Infinitary</a>, from its Community list and from individually reviewed independent repositories.</p>
+<p class="notice">This is an unofficial list. A listing means the license and declared access were read at one commit. It is not a security review or an endorsement: read a panel’s source before you add it.</p>
+<p class="meta">Last checked <time datetime="2026-12-31">2026-12-31</time>. <a href="contributing.html">Suggest, correct or remove a listing</a></p>
+<p class="stale" role="status" hidden>This list has not been checked for over a week. Versions and withdrawals may be out of date.</p>
+<noscript><p>Search and filters need JavaScript. Every panel is listed below, grouped by use.</p></noscript>
+</header>
+<form class="filters" role="search" hidden>
+<label class="search">Search<input type="search" name="q" autocomplete="off" placeholder="Title, author, purpose or tag"></label>
+<label>Category<select name="category"><option value="">All</option><option value="focus-desktop">Focus and desktop</option><option value="accounts-usage">Accounts and usage</option><option value="computers">Computers</option><option value="work-progress">Work in progress</option><option value="decisions-delivery">Decisions and delivery</option></select></label>
+<label>Source<select name="source"><option value="">All</option><option value="community">Community</option><option value="independent">Independent</option></select></label>
+<label>Declared access<select name="access"><option value="">All</option><option value="none">No data reads or changes declared</option><option value="app-data">Reads Infinitary data</option><option value="service">Uses a connected service</option><option value="changes">Can change tasks or settings</option></select></label>
+<button type="reset">Clear filters</button>
+</form>
+<main id="panels" tabindex="-1">
+<p class="count" role="status">26 panels</p>
+<p class="empty" hidden>No panel matches. <button type="button" class="clear">Clear filters</button></p>
+<section aria-labelledby="group-focus-desktop">
+<h2 id="group-focus-desktop">Focus and desktop</h2>
+<div class="grid">
+<article class="panel" id="panel-ai-news" data-search="ai news vikyw89 lists recent ai headlines from four technology news sites. news rss headlines" data-source="community" data-category="focus-desktop" data-access="service">
+<h3><a href="#panel-ai-news">AI news</a></h3>
+<p class="meta"><span class="source">Community</span> by <a href="https://github.com/vikyw89">vikyw89</a>&nbsp;· version 1.0.0 at <a href="https://github.com/vikyw89/ai-news/tree/084acdf246a65b28f681c1a7f2f86638217b8b91"><code>084acdf</code></a>&nbsp;· <a href="https://github.com/vikyw89/ai-news/blob/084acdf246a65b28f681c1a7f2f86638217b8b91/LICENSE">MIT license</a></p>
+<p>Lists recent AI headlines from four technology news sites.</p>
+<p class="tags"><span>Focus and desktop</span> <span>Uses a connected service</span></p>
+<details><summary>Access, requirements and installation<span class="visually-hidden"> for AI news</span></summary>
+<dl><dt>Connected service</dt><dd>RSS feeds (action feed_items). Author’s reason: Reads the AI headlines from The Verge, TechCrunch, Ars Technica and MIT Technology Review.</dd><dt>Before you add it</dt><dd>An MCP integration named “RSS feeds” pointing at rss-feed.dsh.sh/mcp, a third-party service.</dd><dt>To install</dt><dd>In Infinitary, open Settings, then Community, search panels for “AI news” and add it. Community adds its newest listed version, which may be later than the one checked here.</dd><dt>Dates</dt><dd>First listed 2026-12-31; this version listed 2026-12-31; checked 2026-12-31</dd></dl>
+</details>
+<p class="links"><a href="https://github.com/vikyw89/ai-news">Repository</a> <a href="https://github.com/vikyw89/ai-news/tree/084acdf246a65b28f681c1a7f2f86638217b8b91">Checked source</a> <a href="https://github.com/vikyw89/ai-news/blob/084acdf246a65b28f681c1a7f2f86638217b8b91/manifest.json">Manifest</a> <a href="https://docs.getinfinitary.com/settings/#community">Community guide</a></p>
+</article>
+<article class="panel" id="panel-calm" data-search="calm yelenplays a pomodoro focus timer and a guided 4-7-8 breathing exercise. timer breathing pomodoro" data-source="independent" data-category="focus-desktop" data-access="none">
+<h3><a href="#panel-calm">Calm</a></h3>
+<p class="meta"><span class="source">Independent</span> by <a href="https://github.com/yelenplays">yelenplays</a>&nbsp;· version 1.4.0 at <a href="https://github.com/yelenplays/infinitary-calm-panel/tree/193f65e7268b9d7f69c5f69904c36a8da70218fc"><code>193f65e</code></a>&nbsp;· <a href="https://github.com/yelenplays/infinitary-calm-panel/blob/193f65e7268b9d7f69c5f69904c36a8da70218fc/LICENSE">MIT license</a></p>
+<p>A Pomodoro focus timer and a guided 4-7-8 breathing exercise.</p>
+<p class="tags"><span>Focus and desktop</span> <span>No data reads or changes declared</span></p>
+<details><summary>Access, requirements and installation<span class="visually-hidden"> for Calm</span></summary>
+<dl><dt>Data access</dt><dd>no data reads, services or changes declared</dd><dt>Command search entries</dt><dd>Start focus block, Breathe 4-7-8</dd><dt>Before you add it</dt><dd>Nothing beyond Infinitary</dd><dt>To install</dt><dd>Follow the author’s guide for release v1.4.0. A tag can be moved, so compare what Infinitary shows with the checked commit.</dd><dt>Dates</dt><dd>Released 2026-12-31; checked 2026-12-31</dd></dl>
+</details>
+<p class="links"><a href="https://github.com/yelenplays/infinitary-calm-panel">Repository</a> <a href="https://github.com/yelenplays/infinitary-calm-panel/tree/193f65e7268b9d7f69c5f69904c36a8da70218fc">Checked source</a> <a href="https://github.com/yelenplays/infinitary-calm-panel/blob/193f65e7268b9d7f69c5f69904c36a8da70218fc/manifest.json">Manifest</a> <a href="https://github.com/yelenplays/infinitary-calm-panel/blob/193f65e7268b9d7f69c5f69904c36a8da70218fc/README.md#add-it-to-infinitary">Author’s guide</a></p>
+</article>
+<article class="panel" id="panel-clock" data-search="clock vikyw89 a dot-digit clock with the date, utc offset and a bar of the day’s half hours. clock time date" data-source="community" data-category="focus-desktop" data-access="none">
+<h3><a href="#panel-clock">Clock</a></h3>
+<p class="meta"><span class="source">Community</span> by <a href="https://github.com/vikyw89">vikyw89</a>&nbsp;· version 1.0.0 at <a href="https://github.com/vikyw89/clock/tree/5aa2224e5a2ccfb1d76c81c242cd4d1f4923f3df"><code>5aa2224</code></a>&nbsp;· <a href="https://github.com/vikyw89/clock/blob/5aa2224e5a2ccfb1d76c81c242cd4d1f4923f3df/LICENSE">MIT license</a></p>
+<p>A dot-digit clock with the date, UTC offset and a bar of the day’s half hours.</p>
+<p class="tags"><span>Focus and desktop</span> <span>No data reads or changes declared</span></p>
+<details><summary>Access, requirements and installation<span class="visually-hidden"> for Clock</span></summary>
+<dl><dt>Data access</dt><dd>no data reads, services or changes declared</dd><dt>Before you add it</dt><dd>Nothing beyond Infinitary</dd><dt>To install</dt><dd>In Infinitary, open Settings, then Community, search panels for “Clock” and add it. Community adds its newest listed version, which may be later than the one checked here.</dd><dt>Dates</dt><dd>First listed 2026-12-31; this version listed 2026-12-31; checked 2026-12-31</dd></dl>
+</details>
+<p class="links"><a href="https://github.com/vikyw89/clock">Repository</a> <a href="https://github.com/vikyw89/clock/tree/5aa2224e5a2ccfb1d76c81c242cd4d1f4923f3df">Checked source</a> <a href="https://github.com/vikyw89/clock/blob/5aa2224e5a2ccfb1d76c81c242cd4d1f4923f3df/manifest.json">Manifest</a> <a href="https://docs.getinfinitary.com/settings/#community">Community guide</a></p>
+</article>
+<article class="panel" id="panel-pomodoro" data-search="pomodoro zachuri a quiet focus and break timer with presets and finish prompts. timer break pomodoro" data-source="community" data-category="focus-desktop" data-access="none">
+<h3><a href="#panel-pomodoro">Pomodoro</a></h3>
+<p class="meta"><span class="source">Community</span> by <a href="https://github.com/zachuri">zachuri</a>&nbsp;· version 1.0.0 at <a href="https://github.com/zachuri/pomodoro/tree/2955b05551ddbbb4e9b349685d7971e3e90aa39c"><code>2955b05</code></a>&nbsp;· <a href="https://github.com/zachuri/pomodoro/blob/2955b05551ddbbb4e9b349685d7971e3e90aa39c/LICENSE">MIT license</a></p>
+<p>A quiet focus and break timer with presets and finish prompts.</p>
+<p class="tags"><span>Focus and desktop</span> <span>No data reads or changes declared</span></p>
+<details><summary>Access, requirements and installation<span class="visually-hidden"> for Pomodoro</span></summary>
+<dl><dt>Data access</dt><dd>no data reads, services or changes declared</dd><dt>Before you add it</dt><dd>Nothing beyond Infinitary</dd><dt>To install</dt><dd>In Infinitary, open Settings, then Community, search panels for “Pomodoro” and add it. Community adds its newest listed version, which may be later than the one checked here.</dd><dt>Dates</dt><dd>First listed 2026-12-31; this version listed 2026-12-31; checked 2026-12-31</dd></dl>
+</details>
+<p class="links"><a href="https://github.com/zachuri/pomodoro">Repository</a> <a href="https://github.com/zachuri/pomodoro/tree/2955b05551ddbbb4e9b349685d7971e3e90aa39c">Checked source</a> <a href="https://github.com/zachuri/pomodoro/blob/2955b05551ddbbb4e9b349685d7971e3e90aa39c/manifest.json">Manifest</a> <a href="https://docs.getinfinitary.com/settings/#community">Community guide</a></p>
+</article>
+<article class="panel" id="panel-theme-toggle" data-search="theme sadik1121 one switch between infinitary’s light and dark themes. theme dark mode light" data-source="community" data-category="focus-desktop" data-access="changes">
+<h3><a href="#panel-theme-toggle">Theme</a></h3>
+<p class="meta"><span class="source">Community</span> by <a href="https://github.com/sadik1121">sadik1121</a>&nbsp;· version 1.0.0 at <a href="https://github.com/sadik1121/theme-toggle/tree/f418963333192afbc3da49b0d597a5c81ff5934a"><code>f418963</code></a>&nbsp;· <a href="https://github.com/sadik1121/theme-toggle/blob/f418963333192afbc3da49b0d597a5c81ff5934a/LICENSE">MIT license</a></p>
+<p>One switch between Infinitary’s light and dark themes.</p>
+<p class="tags"><span>Focus and desktop</span> <span>Can change tasks or settings</span></p>
+<details><summary>Access, requirements and installation<span class="visually-hidden"> for Theme</span></summary>
+<dl><dt>Changes</dt><dd>settings on your click: theme</dd><dt>Before you add it</dt><dd>Nothing beyond Infinitary</dd><dt>To install</dt><dd>In Infinitary, open Settings, then Community, search panels for “Theme” and add it. Community adds its newest listed version, which may be later than the one checked here.</dd><dt>Dates</dt><dd>First listed 2026-12-31; this version listed 2026-12-31; checked 2026-12-31</dd></dl>
+</details>
+<p class="links"><a href="https://github.com/sadik1121/theme-toggle">Repository</a> <a href="https://github.com/sadik1121/theme-toggle/tree/f418963333192afbc3da49b0d597a5c81ff5934a">Checked source</a> <a href="https://github.com/sadik1121/theme-toggle/blob/f418963333192afbc3da49b0d597a5c81ff5934a/manifest.json">Manifest</a> <a href="https://docs.getinfinitary.com/settings/#community">Community guide</a></p>
+</article>
+<article class="panel" id="panel-clock-weather" data-search="weather shovoncodes weather and air quality for the city of your time zone, from open-meteo. weather air quality forecast" data-source="community" data-category="focus-desktop" data-access="service">
+<h3><a href="#panel-clock-weather">Weather</a></h3>
+<p class="meta"><span class="source">Community</span> by <a href="https://github.com/ShovonCodes">ShovonCodes</a>&nbsp;· version 1.0.0 at <a href="https://github.com/ShovonCodes/clock-weather/tree/b256aaa1b686acbb9e72850628889ed934dc01de"><code>b256aaa</code></a>&nbsp;· <a href="https://github.com/ShovonCodes/clock-weather/blob/b256aaa1b686acbb9e72850628889ed934dc01de/LICENSE">MIT license</a></p>
+<p>Weather and air quality for the city of your time zone, from Open-Meteo.</p>
+<p class="tags"><span>Focus and desktop</span> <span>Uses a connected service</span></p>
+<details><summary>Access, requirements and installation<span class="visually-hidden"> for Weather</span></summary>
+<dl><dt>Connected service</dt><dd>open-meteo (action geocoding, action weather_forecast, action air_quality). Author’s reason: Reads the weather and air quality for the city of your time zone.</dd><dt>Before you add it</dt><dd>An MCP server you add yourself, named “open-meteo”. The author’s guide runs a third-party npm package on your computer with Node.js 22 or later.</dd><dt>To install</dt><dd>In Infinitary, open Settings, then Community, search panels for “Weather” and add it. Community adds its newest listed version, which may be later than the one checked here.</dd><dt>Dates</dt><dd>First listed 2026-12-31; this version listed 2026-12-31; checked 2026-12-31</dd></dl>
+</details>
+<p class="links"><a href="https://github.com/ShovonCodes/clock-weather">Repository</a> <a href="https://github.com/ShovonCodes/clock-weather/tree/b256aaa1b686acbb9e72850628889ed934dc01de">Checked source</a> <a href="https://github.com/ShovonCodes/clock-weather/blob/b256aaa1b686acbb9e72850628889ed934dc01de/manifest.json">Manifest</a> <a href="https://docs.getinfinitary.com/settings/#community">Community guide</a></p>
+</article>
+</div>
+</section>
+<section aria-labelledby="group-accounts-usage">
+<h2 id="group-accounts-usage">Accounts and usage</h2>
+<div class="grid">
+<article class="panel" id="panel-claude-quota" data-search="claude quota ammfed shows what remains of each signed-in claude account’s usage limit, with a button to refresh it. claude limits quota" data-source="community" data-category="accounts-usage" data-access="app-data changes">
+<h3><a href="#panel-claude-quota">Claude quota</a></h3>
+<p class="meta"><span class="source">Community</span> by <a href="https://github.com/ammfed">ammfed</a>&nbsp;· version 1.0.0 at <a href="https://github.com/ammfed/claude-quota/tree/3731ae026ca498c8de5155df7ac9bca00c752fd6"><code>3731ae0</code></a>&nbsp;· <a href="https://github.com/ammfed/claude-quota/blob/3731ae026ca498c8de5155df7ac9bca00c752fd6/LICENSE">MIT license</a></p>
+<p>Shows what remains of each signed-in Claude account’s usage limit, with a button to refresh it.</p>
+<p class="tags"><span>Accounts and usage</span> <span>Reads Infinitary data</span> <span>Can change tasks or settings</span></p>
+<details><summary>Access, requirements and installation<span class="visually-hidden"> for Claude quota</span></summary>
+<dl><dt>Reads</dt><dd>account limits and usage (quota.snapshot)</dd><dt>Changes</dt><dd>settings on your click: refresh-usage</dd><dt>Before you add it</dt><dd>A signed-in Claude account.</dd><dt>To install</dt><dd>In Infinitary, open Settings, then Community, search panels for “Claude quota” and add it. Community adds its newest listed version, which may be later than the one checked here.</dd><dt>Dates</dt><dd>First listed 2026-12-29; this version listed 2026-12-29; checked 2026-12-31</dd></dl>
+</details>
+<p class="links"><a href="https://github.com/ammfed/claude-quota">Repository</a> <a href="https://github.com/ammfed/claude-quota/tree/3731ae026ca498c8de5155df7ac9bca00c752fd6">Checked source</a> <a href="https://github.com/ammfed/claude-quota/blob/3731ae026ca498c8de5155df7ac9bca00c752fd6/manifest.json">Manifest</a> <a href="https://docs.getinfinitary.com/settings/#community">Community guide</a></p>
+</article>
+<article class="panel" id="panel-claude-usage" data-search="claude usage shovoncodes shows use of claude’s 5-hour and 7-day limits, the pace toward each reset and when it comes. claude limits pace" data-source="community" data-category="accounts-usage" data-access="app-data">
+<h3><a href="#panel-claude-usage">Claude usage</a></h3>
+<p class="meta"><span class="source">Community</span> by <a href="https://github.com/ShovonCodes">ShovonCodes</a>&nbsp;· version 1.0.0 at <a href="https://github.com/ShovonCodes/claude-usage/tree/388a35d8778fc1028e78e7fccae725e12969f254"><code>388a35d</code></a>&nbsp;· <a href="https://github.com/ShovonCodes/claude-usage/blob/388a35d8778fc1028e78e7fccae725e12969f254/LICENSE">MIT license</a></p>
+<p>Shows use of Claude’s 5-hour and 7-day limits, the pace toward each reset and when it comes.</p>
+<p class="tags"><span>Accounts and usage</span> <span>Reads Infinitary data</span></p>
+<details><summary>Access, requirements and installation<span class="visually-hidden"> for Claude usage</span></summary>
+<dl><dt>Reads</dt><dd>account limits and usage (quota.snapshot)</dd><dt>Before you add it</dt><dd>A signed-in Claude account.</dd><dt>To install</dt><dd>In Infinitary, open Settings, then Community, search panels for “Claude usage” and add it. Community adds its newest listed version, which may be later than the one checked here.</dd><dt>Dates</dt><dd>First listed 2026-12-31; this version listed 2026-12-31; checked 2026-12-31</dd></dl>
+</details>
+<p class="links"><a href="https://github.com/ShovonCodes/claude-usage">Repository</a> <a href="https://github.com/ShovonCodes/claude-usage/tree/388a35d8778fc1028e78e7fccae725e12969f254">Checked source</a> <a href="https://github.com/ShovonCodes/claude-usage/blob/388a35d8778fc1028e78e7fccae725e12969f254/manifest.json">Manifest</a> <a href="https://docs.getinfinitary.com/settings/#community">Community guide</a></p>
+</article>
+<article class="panel" id="panel-model-usage" data-search="model usage leo1oel a ring for each account and limit window showing the share left, reset time and pace. limits quota rings" data-source="community" data-category="accounts-usage" data-access="app-data">
+<h3><a href="#panel-model-usage">Model usage</a></h3>
+<p class="meta"><span class="source">Community</span> by <a href="https://github.com/leo1oel">leo1oel</a>&nbsp;· version 1.0.1 at <a href="https://github.com/leo1oel/model-usage/tree/f14a79b1de6cad511632615b7b4b950f84eaa964"><code>f14a79b</code></a>&nbsp;· <a href="https://github.com/leo1oel/model-usage/blob/f14a79b1de6cad511632615b7b4b950f84eaa964/LICENSE">MIT license</a></p>
+<p>A ring for each account and limit window showing the share left, reset time and pace.</p>
+<p class="tags"><span>Accounts and usage</span> <span>Reads Infinitary data</span></p>
+<details><summary>Access, requirements and installation<span class="visually-hidden"> for Model usage</span></summary>
+<dl><dt>Reads</dt><dd>account limits and usage (quota.snapshot)</dd><dt>Before you add it</dt><dd>Connected AI accounts whose limits Infinitary can read.</dd><dt>To install</dt><dd>In Infinitary, open Settings, then Community, search panels for “Model usage” and add it. Community adds its newest listed version, which may be later than the one checked here.</dd><dt>Dates</dt><dd>First listed 2026-12-29; this version listed 2026-12-29; checked 2026-12-31</dd></dl>
+</details>
+<p class="links"><a href="https://github.com/leo1oel/model-usage">Repository</a> <a href="https://github.com/leo1oel/model-usage/tree/f14a79b1de6cad511632615b7b4b950f84eaa964">Checked source</a> <a href="https://github.com/leo1oel/model-usage/blob/f14a79b1de6cad511632615b7b4b950f84eaa964/manifest.json">Manifest</a> <a href="https://docs.getinfinitary.com/settings/#community">Community guide</a></p>
+</article>
+<article class="panel" id="panel-subscription-usage" data-search="subscription usage vikyw89 how much of each ai subscription’s allowance remains and whether the pace is even. subscriptions limits pace" data-source="community" data-category="accounts-usage" data-access="app-data">
+<h3><a href="#panel-subscription-usage">Subscription usage</a></h3>
+<p class="meta"><span class="source">Community</span> by <a href="https://github.com/vikyw89">vikyw89</a>&nbsp;· version 1.0.0 at <a href="https://github.com/vikyw89/subscription-usage/tree/3bfc5f31a2ba10a0b68b14da1f728bdf92df6335"><code>3bfc5f3</code></a>&nbsp;· <a href="https://github.com/vikyw89/subscription-usage/blob/3bfc5f31a2ba10a0b68b14da1f728bdf92df6335/LICENSE">MIT license</a></p>
+<p>How much of each AI subscription’s allowance remains and whether the pace is even.</p>
+<p class="tags"><span>Accounts and usage</span> <span>Reads Infinitary data</span></p>
+<details><summary>Access, requirements and installation<span class="visually-hidden"> for Subscription usage</span></summary>
+<dl><dt>Reads</dt><dd>account limits and usage (quota.snapshot)</dd><dt>Before you add it</dt><dd>Connected AI accounts whose limits Infinitary can read.</dd><dt>To install</dt><dd>In Infinitary, open Settings, then Community, search panels for “Subscription usage” and add it. Community adds its newest listed version, which may be later than the one checked here.</dd><dt>Dates</dt><dd>First listed 2026-12-31; this version listed 2026-12-31; checked 2026-12-31</dd></dl>
+</details>
+<p class="links"><a href="https://github.com/vikyw89/subscription-usage">Repository</a> <a href="https://github.com/vikyw89/subscription-usage/tree/3bfc5f31a2ba10a0b68b14da1f728bdf92df6335">Checked source</a> <a href="https://github.com/vikyw89/subscription-usage/blob/3bfc5f31a2ba10a0b68b14da1f728bdf92df6335/manifest.json">Manifest</a> <a href="https://docs.getinfinitary.com/settings/#community">Community guide</a></p>
+</article>
+<article class="panel" id="panel-subscriptions-and-computers" data-search="subscriptions and computers soydachi ai account limits, api budgets and every computer’s load, memory and disk in one panel. budgets limits disk" data-source="community" data-category="accounts-usage computers" data-access="app-data">
+<h3><a href="#panel-subscriptions-and-computers">Subscriptions and computers</a></h3>
+<p class="meta"><span class="source">Community</span> by <a href="https://github.com/soydachi">soydachi</a>&nbsp;· version 1.0.1 at <a href="https://github.com/soydachi/subscriptions-and-computers/tree/06e586b72c9e40f99449e97a286fb5ffafc8ba01"><code>06e586b</code></a>&nbsp;· <a href="https://github.com/soydachi/subscriptions-and-computers/blob/06e586b72c9e40f99449e97a286fb5ffafc8ba01/LICENSE">MIT license</a></p>
+<p>AI account limits, API budgets and every computer’s load, memory and disk in one panel.</p>
+<p class="tags"><span>Accounts and usage</span> <span>Computers</span> <span>Reads Infinitary data</span></p>
+<details><summary>Access, requirements and installation<span class="visually-hidden"> for Subscriptions and computers</span></summary>
+<dl><dt>Reads</dt><dd>account limits and usage (quota.snapshot), computer load, memory and disk (computers.resources)</dd><dt>Before you add it</dt><dd>Connected AI accounts whose limits Infinitary can read.</dd><dt>To install</dt><dd>In Infinitary, open Settings, then Community, search panels for “Subscriptions and computers” and add it. Community adds its newest listed version, which may be later than the one checked here.</dd><dt>Dates</dt><dd>First listed 2026-12-30; this version listed 2026-12-30; checked 2026-12-31</dd></dl>
+</details>
+<p class="links"><a href="https://github.com/soydachi/subscriptions-and-computers">Repository</a> <a href="https://github.com/soydachi/subscriptions-and-computers/tree/06e586b72c9e40f99449e97a286fb5ffafc8ba01">Checked source</a> <a href="https://github.com/soydachi/subscriptions-and-computers/blob/06e586b72c9e40f99449e97a286fb5ffafc8ba01/manifest.json">Manifest</a> <a href="https://docs.getinfinitary.com/settings/#community">Community guide</a></p>
+</article>
+<article class="panel" id="panel-task-cycle-time" data-search="usage breakdown upnorthmedia seven days of task time by stage, recorded tokens and estimated spend for each project. tokens spend cycle time" data-source="community" data-category="accounts-usage decisions-delivery" data-access="app-data">
+<h3><a href="#panel-task-cycle-time">Usage Breakdown</a></h3>
+<p class="meta"><span class="source">Community</span> by <a href="https://github.com/upnorthmedia">upnorthmedia</a>&nbsp;· version 1.0.0 at <a href="https://github.com/upnorthmedia/task-cycle-time/tree/47884a6058843687e66420e890ebdbb9f64018cb"><code>47884a6</code></a>&nbsp;· <a href="https://github.com/upnorthmedia/task-cycle-time/blob/47884a6058843687e66420e890ebdbb9f64018cb/LICENSE">MIT license</a></p>
+<p>Seven days of task time by stage, recorded tokens and estimated spend for each project.</p>
+<p class="tags"><span>Accounts and usage</span> <span>Decisions and delivery</span> <span>Reads Infinitary data</span></p>
+<details><summary>Access, requirements and installation<span class="visually-hidden"> for Usage Breakdown</span></summary>
+<dl><dt>Queries record views</dt><dd>time spent on tasks (v_task_time_v1), task records (v_tasks_v1), token usage records (v_usage_v1), projects (v_projects_v1)</dd><dt>Before you add it</dt><dd>Nothing beyond Infinitary</dd><dt>To install</dt><dd>In Infinitary, open Settings, then Community, search panels for “Usage Breakdown” and add it. Community adds its newest listed version, which may be later than the one checked here.</dd><dt>Dates</dt><dd>First listed 2026-12-30; this version listed 2026-12-30; checked 2026-12-31</dd></dl>
+</details>
+<p class="links"><a href="https://github.com/upnorthmedia/task-cycle-time">Repository</a> <a href="https://github.com/upnorthmedia/task-cycle-time/tree/47884a6058843687e66420e890ebdbb9f64018cb">Checked source</a> <a href="https://github.com/upnorthmedia/task-cycle-time/blob/47884a6058843687e66420e890ebdbb9f64018cb/manifest.json">Manifest</a> <a href="https://docs.getinfinitary.com/settings/#community">Community guide</a></p>
+</article>
+<article class="panel" id="panel-weekly-limits" data-search="usage limits m-moravcik each ai account’s limit windows, pay-per-use budgets, token counts and an optional spend row. limits tokens budgets" data-source="community" data-category="accounts-usage" data-access="app-data">
+<h3><a href="#panel-weekly-limits">Usage limits</a></h3>
+<p class="meta"><span class="source">Community</span> by <a href="https://github.com/m-moravcik">m-moravcik</a>&nbsp;· version 1.2.0 at <a href="https://github.com/m-moravcik/weekly-limits/tree/3498e9df5a23c04d081205f3ead909345c8069a1"><code>3498e9d</code></a>&nbsp;· <a href="https://github.com/m-moravcik/weekly-limits/blob/3498e9df5a23c04d081205f3ead909345c8069a1/LICENSE">MIT license</a></p>
+<p>Each AI account’s limit windows, pay-per-use budgets, token counts and an optional spend row.</p>
+<p class="tags"><span>Accounts and usage</span> <span>Reads Infinitary data</span></p>
+<details><summary>Access, requirements and installation<span class="visually-hidden"> for Usage limits</span></summary>
+<dl><dt>Reads</dt><dd>account limits and usage (quota.snapshot)</dd><dt>Queries record views</dt><dd>token usage records (v_usage_v1)</dd><dt>Before you add it</dt><dd>Connected AI accounts whose limits Infinitary can read.</dd><dt>To install</dt><dd>In Infinitary, open Settings, then Community, search panels for “Usage limits” and add it. Community adds its newest listed version, which may be later than the one checked here.</dd><dt>Dates</dt><dd>First listed 2026-12-29; this version listed 2026-12-31; checked 2026-12-31</dd></dl>
+</details>
+<p class="links"><a href="https://github.com/m-moravcik/weekly-limits">Repository</a> <a href="https://github.com/m-moravcik/weekly-limits/tree/3498e9df5a23c04d081205f3ead909345c8069a1">Checked source</a> <a href="https://github.com/m-moravcik/weekly-limits/blob/3498e9df5a23c04d081205f3ead909345c8069a1/manifest.json">Manifest</a> <a href="https://docs.getinfinitary.com/settings/#community">Community guide</a></p>
+</article>
+</div>
+</section>
+<section aria-labelledby="group-computers">
+<h2 id="group-computers">Computers</h2>
+<div class="grid">
+<article class="panel" id="panel-computer-load" data-search="computer load rixter145 shows each computer’s load, tasks and accounts in use; reordering queued tasks drafts a request for you to send. cpu memory queue" data-source="community" data-category="computers work-progress" data-access="app-data">
+<h3><a href="#panel-computer-load">Computer load</a></h3>
+<p class="meta"><span class="source">Community</span> by <a href="https://github.com/Rixter145">Rixter145</a>&nbsp;· version 1.0.1 at <a href="https://github.com/Rixter145/computer-load/tree/bb7529e4481eb6fd27de2d5b65433f26c579a7f8"><code>bb7529e</code></a>&nbsp;· <a href="https://github.com/Rixter145/computer-load/blob/bb7529e4481eb6fd27de2d5b65433f26c579a7f8/LICENSE">MIT license</a></p>
+<p>Shows each computer’s load, tasks and accounts in use; reordering queued tasks drafts a request for you to send.</p>
+<p class="tags"><span>Computers</span> <span>Work in progress</span> <span>Reads Infinitary data</span></p>
+<details><summary>Access, requirements and installation<span class="visually-hidden"> for Computer load</span></summary>
+<dl><dt>Reads</dt><dd>computer load, memory and disk (computers.resources), your task list (tasks.board)</dd><dt>Queries record views</dt><dd>token usage records (v_usage_v1), task records (v_tasks_v1)</dd><dt>Command search entries</dt><dd>Show or hide the computer load board</dd><dt>Opens cards</dt><dd>Computer load</dd><dt>Before you add it</dt><dd>Nothing beyond Infinitary</dd><dt>To install</dt><dd>In Infinitary, open Settings, then Community, search panels for “Computer load” and add it. Community adds its newest listed version, which may be later than the one checked here.</dd><dt>Dates</dt><dd>First listed 2026-12-30; this version listed 2026-12-30; checked 2026-12-31</dd></dl>
+</details>
+<p class="links"><a href="https://github.com/Rixter145/computer-load">Repository</a> <a href="https://github.com/Rixter145/computer-load/tree/bb7529e4481eb6fd27de2d5b65433f26c579a7f8">Checked source</a> <a href="https://github.com/Rixter145/computer-load/blob/bb7529e4481eb6fd27de2d5b65433f26c579a7f8/manifest.json">Manifest</a> <a href="https://docs.getinfinitary.com/settings/#community">Community guide</a></p>
+</article>
+<article class="panel" id="panel-computers" data-search="computers andrecarocha status, cpu, memory and disk for every connected computer, flagging low disk and memory. cpu memory disk" data-source="community" data-category="computers" data-access="app-data">
+<h3><a href="#panel-computers">Computers</a></h3>
+<p class="meta"><span class="source">Community</span> by <a href="https://github.com/andrecarocha">andrecarocha</a>&nbsp;· version 1.0.0 at <a href="https://github.com/andrecarocha/computers/tree/d9e92397df2b265f74fb5c70403d790a5b478c98"><code>d9e9239</code></a>&nbsp;· <a href="https://github.com/andrecarocha/computers/blob/d9e92397df2b265f74fb5c70403d790a5b478c98/LICENSE">MIT license</a></p>
+<p>Status, CPU, memory and disk for every connected computer, flagging low disk and memory.</p>
+<p class="tags"><span>Computers</span> <span>Reads Infinitary data</span></p>
+<details><summary>Access, requirements and installation<span class="visually-hidden"> for Computers</span></summary>
+<dl><dt>Reads</dt><dd>computer load, memory and disk (computers.resources)</dd><dt>Before you add it</dt><dd>Nothing beyond Infinitary</dd><dt>To install</dt><dd>In Infinitary, open Settings, then Community, search panels for “Computers” and add it. Community adds its newest listed version, which may be later than the one checked here.</dd><dt>Dates</dt><dd>First listed 2026-12-29; this version listed 2026-12-29; checked 2026-12-31</dd></dl>
+</details>
+<p class="links"><a href="https://github.com/andrecarocha/computers">Repository</a> <a href="https://github.com/andrecarocha/computers/tree/d9e92397df2b265f74fb5c70403d790a5b478c98">Checked source</a> <a href="https://github.com/andrecarocha/computers/blob/d9e92397df2b265f74fb5c70403d790a5b478c98/manifest.json">Manifest</a> <a href="https://docs.getinfinitary.com/settings/#community">Community guide</a></p>
+</article>
+<article class="panel" id="panel-infinitary-panel-computers" data-search="infinitary-panel-computers kunchenguid cpu, memory, disk and, where available, gpu use across connected computers. cpu gpu memory" data-source="community" data-category="computers" data-access="app-data">
+<h3><a href="#panel-infinitary-panel-computers">infinitary-panel-computers</a></h3>
+<p class="meta"><span class="source">Community</span> by <a href="https://github.com/kunchenguid">kunchenguid</a>&nbsp;· version 1.0.0 at <a href="https://github.com/kunchenguid/infinitary-panel-computers/tree/d768aa43de771dea143fed7307e12057beed7ea5"><code>d768aa4</code></a>&nbsp;· <a href="https://github.com/kunchenguid/infinitary-panel-computers/blob/d768aa43de771dea143fed7307e12057beed7ea5/LICENSE">MIT license</a></p>
+<p>CPU, memory, disk and, where available, GPU use across connected computers.</p>
+<p class="tags"><span>Computers</span> <span>Reads Infinitary data</span></p>
+<details><summary>Access, requirements and installation<span class="visually-hidden"> for infinitary-panel-computers</span></summary>
+<dl><dt>Reads</dt><dd>computer load, memory and disk (computers.resources)</dd><dt>Before you add it</dt><dd>Nothing beyond Infinitary</dd><dt>To install</dt><dd>In Infinitary, open Settings, then Community, search panels for “infinitary-panel-computers” and add it. Community adds its newest listed version, which may be later than the one checked here.</dd><dt>Dates</dt><dd>First listed 2026-12-28; this version listed 2026-12-28; checked 2026-12-31</dd></dl>
+</details>
+<p class="links"><a href="https://github.com/kunchenguid/infinitary-panel-computers">Repository</a> <a href="https://github.com/kunchenguid/infinitary-panel-computers/tree/d768aa43de771dea143fed7307e12057beed7ea5">Checked source</a> <a href="https://github.com/kunchenguid/infinitary-panel-computers/blob/d768aa43de771dea143fed7307e12057beed7ea5/manifest.json">Manifest</a> <a href="https://docs.getinfinitary.com/settings/#community">Community guide</a></p>
+</article>
+</div>
+</section>
+<section aria-labelledby="group-work-progress">
+<h2 id="group-work-progress">Work in progress</h2>
+<div class="grid">
+<article class="panel" id="panel-active-models" data-search="active by model hsuperman counts active tasks by coding tool and model, split into working, merging and blocked or stalled. models tasks counts" data-source="community" data-category="work-progress" data-access="app-data">
+<h3><a href="#panel-active-models">Active by model</a></h3>
+<p class="meta"><span class="source">Community</span> by <a href="https://github.com/hsuperman">hsuperman</a>&nbsp;· version 1.0.0 at <a href="https://github.com/hsuperman/active-models/tree/02113f2a63b2c8049a17ad4dedde80b0bdb49f0c"><code>02113f2</code></a>&nbsp;· <a href="https://github.com/hsuperman/active-models/blob/02113f2a63b2c8049a17ad4dedde80b0bdb49f0c/LICENSE">MIT license</a></p>
+<p>Counts active tasks by coding tool and model, split into working, merging and blocked or stalled.</p>
+<p class="tags"><span>Work in progress</span> <span>Reads Infinitary data</span></p>
+<details><summary>Access, requirements and installation<span class="visually-hidden"> for Active by model</span></summary>
+<dl><dt>Reads</dt><dd>your task list (tasks.board)</dd><dt>Before you add it</dt><dd>Nothing beyond Infinitary</dd><dt>To install</dt><dd>In Infinitary, open Settings, then Community, search panels for “Active by model” and add it. Community adds its newest listed version, which may be later than the one checked here.</dd><dt>Dates</dt><dd>First listed 2026-12-31; this version listed 2026-12-31; checked 2026-12-31</dd></dl>
+</details>
+<p class="links"><a href="https://github.com/hsuperman/active-models">Repository</a> <a href="https://github.com/hsuperman/active-models/tree/02113f2a63b2c8049a17ad4dedde80b0bdb49f0c">Checked source</a> <a href="https://github.com/hsuperman/active-models/blob/02113f2a63b2c8049a17ad4dedde80b0bdb49f0c/manifest.json">Manifest</a> <a href="https://docs.getinfinitary.com/settings/#community">Community guide</a></p>
+</article>
+<article class="panel" id="panel-projects" data-search="projects ammfed open projects with their tasks ordered by dependency, their phase and stalled flags. projects tasks stalled" data-source="community" data-category="work-progress" data-access="app-data">
+<h3><a href="#panel-projects">Projects</a></h3>
+<p class="meta"><span class="source">Community</span> by <a href="https://github.com/ammfed">ammfed</a>&nbsp;· version 1.0.0 at <a href="https://github.com/ammfed/projects/tree/1452f4dc2fe382995fa05aa32beb05a89c619a51"><code>1452f4d</code></a>&nbsp;· <a href="https://github.com/ammfed/projects/blob/1452f4dc2fe382995fa05aa32beb05a89c619a51/LICENSE">MIT license</a></p>
+<p>Open projects with their tasks ordered by dependency, their phase and stalled flags.</p>
+<p class="tags"><span>Work in progress</span> <span>Reads Infinitary data</span></p>
+<details><summary>Access, requirements and installation<span class="visually-hidden"> for Projects</span></summary>
+<dl><dt>Reads</dt><dd>your task list (tasks.board)</dd><dt>Before you add it</dt><dd>Nothing beyond Infinitary</dd><dt>To install</dt><dd>In Infinitary, open Settings, then Community, search panels for “Projects” and add it. Community adds its newest listed version, which may be later than the one checked here.</dd><dt>Dates</dt><dd>First listed 2026-12-29; this version listed 2026-12-29; checked 2026-12-31</dd></dl>
+</details>
+<p class="links"><a href="https://github.com/ammfed/projects">Repository</a> <a href="https://github.com/ammfed/projects/tree/1452f4dc2fe382995fa05aa32beb05a89c619a51">Checked source</a> <a href="https://github.com/ammfed/projects/blob/1452f4dc2fe382995fa05aa32beb05a89c619a51/manifest.json">Manifest</a> <a href="https://docs.getinfinitary.com/settings/#community">Community guide</a></p>
+</article>
+<article class="panel" id="panel-task-cards" data-search="task cards leo1oel live tasks as cards colored by computer, with recorded steps and a way to start backlog work. tasks cards steps" data-source="community" data-category="work-progress" data-access="app-data changes">
+<h3><a href="#panel-task-cards">Task cards</a></h3>
+<p class="meta"><span class="source">Community</span> by <a href="https://github.com/leo1oel">leo1oel</a>&nbsp;· version 1.0.0 at <a href="https://github.com/leo1oel/task-cards/tree/e501bbb0d2a08a7f3be3376c8c434286841638cb"><code>e501bbb</code></a>&nbsp;· <a href="https://github.com/leo1oel/task-cards/blob/e501bbb0d2a08a7f3be3376c8c434286841638cb/LICENSE">MIT license</a></p>
+<p>Live tasks as cards colored by computer, with recorded steps and a way to start backlog work.</p>
+<p class="tags"><span>Work in progress</span> <span>Reads Infinitary data</span> <span>Can change tasks or settings</span></p>
+<details><summary>Access, requirements and installation<span class="visually-hidden"> for Task cards</span></summary>
+<dl><dt>Reads</dt><dd>your task list (tasks.board), task details (tasks.detail), computer load, memory and disk (computers.resources)</dd><dt>Changes</dt><dd>can move your tasks</dd><dt>Before you add it</dt><dd>Nothing beyond Infinitary</dd><dt>To install</dt><dd>In Infinitary, open Settings, then Community, search panels for “Task cards” and add it. Community adds its newest listed version, which may be later than the one checked here.</dd><dt>Dates</dt><dd>First listed 2026-12-29; this version listed 2026-12-29; checked 2026-12-31</dd></dl>
+</details>
+<p class="links"><a href="https://github.com/leo1oel/task-cards">Repository</a> <a href="https://github.com/leo1oel/task-cards/tree/e501bbb0d2a08a7f3be3376c8c434286841638cb">Checked source</a> <a href="https://github.com/leo1oel/task-cards/blob/e501bbb0d2a08a7f3be3376c8c434286841638cb/manifest.json">Manifest</a> <a href="https://docs.getinfinitary.com/settings/#community">Community guide</a></p>
+</article>
+<article class="panel" id="panel-queue-backlog" data-search="task counts hsuperman counts open tasks by what each is doing or waiting for, warning when a stalled one blocks others. tasks backlog counts" data-source="community" data-category="work-progress" data-access="app-data">
+<h3><a href="#panel-queue-backlog">Task counts</a></h3>
+<p class="meta"><span class="source">Community</span> by <a href="https://github.com/hsuperman">hsuperman</a>&nbsp;· version 1.0.0 at <a href="https://github.com/hsuperman/queue-backlog/tree/78a1219194585faa07a4c81a82807b7e1b497d51"><code>78a1219</code></a>&nbsp;· <a href="https://github.com/hsuperman/queue-backlog/blob/78a1219194585faa07a4c81a82807b7e1b497d51/LICENSE">MIT license</a></p>
+<p>Counts open tasks by what each is doing or waiting for, warning when a stalled one blocks others.</p>
+<p class="tags"><span>Work in progress</span> <span>Reads Infinitary data</span></p>
+<details><summary>Access, requirements and installation<span class="visually-hidden"> for Task counts</span></summary>
+<dl><dt>Reads</dt><dd>your task list (tasks.board), task batches (batches.list)</dd><dt>Before you add it</dt><dd>Nothing beyond Infinitary</dd><dt>To install</dt><dd>In Infinitary, open Settings, then Community, search panels for “Task counts” and add it. Community adds its newest listed version, which may be later than the one checked here.</dd><dt>Dates</dt><dd>First listed 2026-12-31; this version listed 2026-12-31; checked 2026-12-31</dd></dl>
+</details>
+<p class="links"><a href="https://github.com/hsuperman/queue-backlog">Repository</a> <a href="https://github.com/hsuperman/queue-backlog/tree/78a1219194585faa07a4c81a82807b7e1b497d51">Checked source</a> <a href="https://github.com/hsuperman/queue-backlog/blob/78a1219194585faa07a4c81a82807b7e1b497d51/manifest.json">Manifest</a> <a href="https://docs.getinfinitary.com/settings/#community">Community guide</a></p>
+</article>
+<article class="panel" id="panel-workflow-timeline" data-search="workflow timeline ammfed a timeline of each project’s tasks by workflow phase, with lines to blockers. timeline projects blockers" data-source="community" data-category="work-progress" data-access="app-data">
+<h3><a href="#panel-workflow-timeline">Workflow timeline</a></h3>
+<p class="meta"><span class="source">Community</span> by <a href="https://github.com/ammfed">ammfed</a>&nbsp;· version 1.0.0 at <a href="https://github.com/ammfed/workflow-timeline/tree/5f5d9b0dfe7adaab03e2ce7be82b8dcdd2b88546"><code>5f5d9b0</code></a>&nbsp;· <a href="https://github.com/ammfed/workflow-timeline/blob/5f5d9b0dfe7adaab03e2ce7be82b8dcdd2b88546/LICENSE">MIT license</a></p>
+<p>A timeline of each project’s tasks by workflow phase, with lines to blockers.</p>
+<p class="tags"><span>Work in progress</span> <span>Reads Infinitary data</span></p>
+<details><summary>Access, requirements and installation<span class="visually-hidden"> for Workflow timeline</span></summary>
+<dl><dt>Reads</dt><dd>your task list (tasks.board)</dd><dt>Queries record views</dt><dd>task records (v_tasks_v1), task tags (v_task_tags_v1), links between tasks (v_task_links_v1), projects (v_projects_v1)</dd><dt>Before you add it</dt><dd>Nothing beyond Infinitary</dd><dt>To install</dt><dd>In Infinitary, open Settings, then Community, search panels for “Workflow timeline” and add it. Community adds its newest listed version, which may be later than the one checked here.</dd><dt>Dates</dt><dd>First listed 2026-12-29; this version listed 2026-12-29; checked 2026-12-31</dd></dl>
+</details>
+<p class="links"><a href="https://github.com/ammfed/workflow-timeline">Repository</a> <a href="https://github.com/ammfed/workflow-timeline/tree/5f5d9b0dfe7adaab03e2ce7be82b8dcdd2b88546">Checked source</a> <a href="https://github.com/ammfed/workflow-timeline/blob/5f5d9b0dfe7adaab03e2ce7be82b8dcdd2b88546/manifest.json">Manifest</a> <a href="https://docs.getinfinitary.com/settings/#community">Community guide</a></p>
+</article>
+<article class="panel" id="panel-working" data-search="working eboziev running and idle tasks at a glance: last step, stage, computer, model and open questions. tasks running status" data-source="community" data-category="work-progress" data-access="app-data">
+<h3><a href="#panel-working">Working</a></h3>
+<p class="meta"><span class="source">Community</span> by <a href="https://github.com/eboziev">eboziev</a>&nbsp;· version 1.0.0 at <a href="https://github.com/eboziev/working/tree/865484fca3872bbd50edafcde2fea0d9e1b5dd8a"><code>865484f</code></a>&nbsp;· <a href="https://github.com/eboziev/working/blob/865484fca3872bbd50edafcde2fea0d9e1b5dd8a/LICENSE">MIT license</a></p>
+<p>Running and idle tasks at a glance: last step, stage, computer, model and open questions.</p>
+<p class="tags"><span>Work in progress</span> <span>Reads Infinitary data</span></p>
+<details><summary>Access, requirements and installation<span class="visually-hidden"> for Working</span></summary>
+<dl><dt>Reads</dt><dd>your task list (tasks.board), computer load, memory and disk (computers.resources)</dd><dt>Queries record views</dt><dd>task history (v_task_events_v1), cards (v_cards_v1), card threads (v_card_threads_v1)</dd><dt>Before you add it</dt><dd>Nothing beyond Infinitary</dd><dt>To install</dt><dd>In Infinitary, open Settings, then Community, search panels for “Working” and add it. Community adds its newest listed version, which may be later than the one checked here.</dd><dt>Dates</dt><dd>First listed 2026-12-31; this version listed 2026-12-31; checked 2026-12-31</dd></dl>
+</details>
+<p class="links"><a href="https://github.com/eboziev/working">Repository</a> <a href="https://github.com/eboziev/working/tree/865484fca3872bbd50edafcde2fea0d9e1b5dd8a">Checked source</a> <a href="https://github.com/eboziev/working/blob/865484fca3872bbd50edafcde2fea0d9e1b5dd8a/manifest.json">Manifest</a> <a href="https://docs.getinfinitary.com/settings/#community">Community guide</a></p>
+</article>
+</div>
+</section>
+<section aria-labelledby="group-decisions-delivery">
+<h2 id="group-decisions-delivery">Decisions and delivery</h2>
+<div class="grid">
+<article class="panel" id="panel-decisions" data-search="decisions m-moravcik counts your daily card decisions, shows what waits for a click and suggests clicks to save. recognizes card kinds in english and slovak. cards decisions statistics" data-source="community" data-category="decisions-delivery" data-access="app-data">
+<h3><a href="#panel-decisions">Decisions</a></h3>
+<p class="meta"><span class="source">Community</span> by <a href="https://github.com/m-moravcik">m-moravcik</a>&nbsp;· version 1.0.0 at <a href="https://github.com/m-moravcik/decisions/tree/d4c1b0dfa792be358dacf4031cf1060b70974367"><code>d4c1b0d</code></a>&nbsp;· <a href="https://github.com/m-moravcik/decisions/blob/d4c1b0dfa792be358dacf4031cf1060b70974367/LICENSE">MIT license</a></p>
+<p>Counts your daily card decisions, shows what waits for a click and suggests clicks to save. Recognizes card kinds in English and Slovak.</p>
+<p class="tags"><span>Decisions and delivery</span> <span>Reads Infinitary data</span></p>
+<details><summary>Access, requirements and installation<span class="visually-hidden"> for Decisions</span></summary>
+<dl><dt>Reads</dt><dd>your task list (tasks.board), standing directions (knowledge.directions)</dd><dt>Queries record views</dt><dd>cards (v_cards_v1), your answers on cards (v_card_answers_v1), card threads (v_card_threads_v1), task records (v_tasks_v1), repositories (v_repos_v1)</dd><dt>Command search entries</dt><dd>Open the decisions overview</dd><dt>Opens cards</dt><dd>Decisions on cards</dd><dt>Before you add it</dt><dd>Nothing beyond Infinitary</dd><dt>To install</dt><dd>In Infinitary, open Settings, then Community, search panels for “Decisions” and add it. Community adds its newest listed version, which may be later than the one checked here.</dd><dt>Dates</dt><dd>First listed 2026-12-29; this version listed 2026-12-29; checked 2026-12-31</dd></dl>
+</details>
+<p class="links"><a href="https://github.com/m-moravcik/decisions">Repository</a> <a href="https://github.com/m-moravcik/decisions/tree/d4c1b0dfa792be358dacf4031cf1060b70974367">Checked source</a> <a href="https://github.com/m-moravcik/decisions/blob/d4c1b0dfa792be358dacf4031cf1060b70974367/manifest.json">Manifest</a> <a href="https://docs.getinfinitary.com/settings/#community">Community guide</a></p>
+</article>
+<article class="panel" id="panel-gh-activity" data-search="github activity m-moravcik a year of one github account’s contributions and today’s pull requests, grouped by repositories you choose. github pull requests contributions" data-source="community" data-category="decisions-delivery" data-access="service">
+<h3><a href="#panel-gh-activity">GitHub activity</a></h3>
+<p class="meta"><span class="source">Community</span> by <a href="https://github.com/m-moravcik">m-moravcik</a>&nbsp;· version 1.1.0 at <a href="https://github.com/m-moravcik/gh-activity/tree/bb4c2921c0d7744c1077e1970fce8ac35fecd817"><code>bb4c292</code></a>&nbsp;· <a href="https://github.com/m-moravcik/gh-activity/blob/bb4c2921c0d7744c1077e1970fce8ac35fecd817/LICENSE">MIT license</a></p>
+<p>A year of one GitHub account’s contributions and today’s pull requests, grouped by repositories you choose.</p>
+<p class="tags"><span>Decisions and delivery</span> <span>Uses a connected service</span></p>
+<details><summary>Access, requirements and installation<span class="visually-hidden"> for GitHub activity</span></summary>
+<dl><dt>Connected service</dt><dd>github (action read). Author’s reason: Counts the contributions of one connected GitHub account over the last year and reads today&#39;s pull requests in the repositories it can see.</dd><dt>Before you add it</dt><dd>A connected GitHub integration.</dd><dt>To install</dt><dd>In Infinitary, open Settings, then Community, search panels for “GitHub activity” and add it. Community adds its newest listed version, which may be later than the one checked here.</dd><dt>Dates</dt><dd>First listed 2026-12-29; this version listed 2026-12-31; checked 2026-12-31</dd></dl>
+</details>
+<p class="links"><a href="https://github.com/m-moravcik/gh-activity">Repository</a> <a href="https://github.com/m-moravcik/gh-activity/tree/bb4c2921c0d7744c1077e1970fce8ac35fecd817">Checked source</a> <a href="https://github.com/m-moravcik/gh-activity/blob/bb4c2921c0d7744c1077e1970fce8ac35fecd817/manifest.json">Manifest</a> <a href="https://docs.getinfinitary.com/settings/#community">Community guide</a></p>
+</article>
+<article class="panel" id="panel-ship-status" data-search="ship status drcrinkle one overview of task counts, computer load, provider limits and waiting decisions. overview status limits" data-source="community" data-category="decisions-delivery work-progress" data-access="app-data">
+<h3><a href="#panel-ship-status">Ship status</a></h3>
+<p class="meta"><span class="source">Community</span> by <a href="https://github.com/DrCrinkle">DrCrinkle</a>&nbsp;· version 1.0.0 at <a href="https://github.com/DrCrinkle/ship-status/tree/bbe0f3184024bfa08cb108c7640e9e470c3bd5fe"><code>bbe0f31</code></a>&nbsp;· <a href="https://github.com/DrCrinkle/ship-status/blob/bbe0f3184024bfa08cb108c7640e9e470c3bd5fe/LICENSE">MIT license</a></p>
+<p>One overview of task counts, computer load, provider limits and waiting decisions.</p>
+<p class="tags"><span>Decisions and delivery</span> <span>Work in progress</span> <span>Reads Infinitary data</span></p>
+<details><summary>Access, requirements and installation<span class="visually-hidden"> for Ship status</span></summary>
+<dl><dt>Reads</dt><dd>your task list (tasks.board), computer load, memory and disk (computers.resources), account limits and usage (quota.snapshot)</dd><dt>Before you add it</dt><dd>Connected AI accounts whose limits Infinitary can read.</dd><dt>To install</dt><dd>In Infinitary, open Settings, then Community, search panels for “Ship status” and add it. Community adds its newest listed version, which may be later than the one checked here.</dd><dt>Dates</dt><dd>First listed 2026-12-29; this version listed 2026-12-29; checked 2026-12-31</dd></dl>
+</details>
+<p class="links"><a href="https://github.com/DrCrinkle/ship-status">Repository</a> <a href="https://github.com/DrCrinkle/ship-status/tree/bbe0f3184024bfa08cb108c7640e9e470c3bd5fe">Checked source</a> <a href="https://github.com/DrCrinkle/ship-status/blob/bbe0f3184024bfa08cb108c7640e9e470c3bd5fe/manifest.json">Manifest</a> <a href="https://docs.getinfinitary.com/settings/#community">Community guide</a></p>
+</article>
+<article class="panel" id="panel-velocity" data-search="velocity leecalcote completed tasks and merged pull requests by hour and day, from your own record. throughput pull requests chart" data-source="community" data-category="decisions-delivery" data-access="app-data">
+<h3><a href="#panel-velocity">Velocity</a></h3>
+<p class="meta"><span class="source">Community</span> by <a href="https://github.com/leecalcote">leecalcote</a>&nbsp;· version 2.0.0 at <a href="https://github.com/leecalcote/velocity/tree/b7365b239a6089b4e897cbdb3b180cf9d2d81bbd"><code>b7365b2</code></a>&nbsp;· <a href="https://github.com/leecalcote/velocity/blob/b7365b239a6089b4e897cbdb3b180cf9d2d81bbd/LICENSE">MIT license</a></p>
+<p>Completed tasks and merged pull requests by hour and day, from your own record.</p>
+<p class="tags"><span>Decisions and delivery</span> <span>Reads Infinitary data</span></p>
+<details><summary>Access, requirements and installation<span class="visually-hidden"> for Velocity</span></summary>
+<dl><dt>Queries record views</dt><dd>task records (v_tasks_v1), task history (v_task_events_v1)</dd><dt>Command search entries</dt><dd>Show velocity by day and hour</dd><dt>Opens cards</dt><dd>Velocity by day and hour</dd><dt>Before you add it</dt><dd>Nothing beyond Infinitary</dd><dt>To install</dt><dd>In Infinitary, open Settings, then Community, search panels for “Velocity” and add it. Community adds its newest listed version, which may be later than the one checked here.</dd><dt>Dates</dt><dd>First listed 2026-12-29; this version listed 2026-12-30; checked 2026-12-31</dd></dl>
+</details>
+<p class="links"><a href="https://github.com/leecalcote/velocity">Repository</a> <a href="https://github.com/leecalcote/velocity/tree/b7365b239a6089b4e897cbdb3b180cf9d2d81bbd">Checked source</a> <a href="https://github.com/leecalcote/velocity/blob/b7365b239a6089b4e897cbdb3b180cf9d2d81bbd/manifest.json">Manifest</a> <a href="https://docs.getinfinitary.com/settings/#community">Community guide</a></p>
+</article>
+</div>
+</section>
+</main>
+<footer><p>Summaries are written for this directory. Each panel belongs to its author under the license linked beside it. No pictures or panel code are copied here.</p></footer>
+</body>
+</html>

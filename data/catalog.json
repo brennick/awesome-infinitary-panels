@@ -1,0 +1,1390 @@
+{
+  "version": 1,
+  "repository": "https://github.com/brennick/awesome-infinitary-panels",
+  "registry": {
+    "revision": "001118345158575929f65d3082d06caa171ef73d",
+    "committedAt": "2026-12-31T19:18:22Z"
+  },
+  "checkedOn": "2026-12-31",
+  "panels": [
+    {
+      "slug": "active-models",
+      "source": "community",
+      "listingId": "active-models",
+      "repository": "https://github.com/hsuperman/active-models",
+      "repositoryId": 1519778979,
+      "folder": "",
+      "name": "Active by model",
+      "author": "hsuperman",
+      "summary": "Counts active tasks by coding tool and model, split into working, merging and blocked or stalled.",
+      "categories": [
+        "work-progress"
+      ],
+      "tags": [
+        "models",
+        "tasks",
+        "counts"
+      ],
+      "version": "1.0.0",
+      "commit": "02113f2a63b2c8049a17ad4dedde80b0bdb49f0c",
+      "firstListedOn": "2026-12-31",
+      "listedOn": "2026-12-31",
+      "license": {
+        "spdx": "MIT",
+        "path": "LICENSE",
+        "sha256": "316fe26bd485a9a56c42196656c03112633e8a85c757de23c30bb45b1e1a6b81"
+      },
+      "manifestSha256": "d69306148b8b0f037d77e3d1f86ad39362b4cd4a5c993dfcb4f1f9bf76379972",
+      "access": {
+        "reads": [
+          "tasks.board"
+        ],
+        "sql": [],
+        "moves": false,
+        "settings": [],
+        "integrations": [],
+        "storageBytes": null,
+        "offers": []
+      },
+      "commands": [],
+      "cards": [],
+      "prerequisites": [],
+      "guide": {
+        "kind": "community"
+      },
+      "checkedOn": "2026-12-31"
+    },
+    {
+      "slug": "ai-news",
+      "source": "community",
+      "listingId": "ai-news",
+      "repository": "https://github.com/vikyw89/ai-news",
+      "repositoryId": 1519806160,
+      "folder": "",
+      "name": "AI news",
+      "author": "vikyw89",
+      "summary": "Lists recent AI headlines from four technology news sites.",
+      "categories": [
+        "focus-desktop"
+      ],
+      "tags": [
+        "news",
+        "rss",
+        "headlines"
+      ],
+      "version": "1.0.0",
+      "commit": "084acdf246a65b28f681c1a7f2f86638217b8b91",
+      "firstListedOn": "2026-12-31",
+      "listedOn": "2026-12-31",
+      "license": {
+        "spdx": "MIT",
+        "path": "LICENSE",
+        "sha256": "143747851fa608cd82d8b2220053a08786a73fd7462430d2dcaf15ff99047ae1"
+      },
+      "manifestSha256": "5cfdc1615894b409d66bc23d96a6886b3ab2281712c02ffa713e70aaa45ffc25",
+      "access": {
+        "reads": [],
+        "sql": [],
+        "moves": false,
+        "settings": [],
+        "integrations": [
+          {
+            "integration": "RSS feeds",
+            "actions": [
+              "feed_items"
+            ],
+            "events": [],
+            "why": "Reads the AI headlines from The Verge, TechCrunch, Ars Technica and MIT Technology Review."
+          }
+        ],
+        "storageBytes": null,
+        "offers": []
+      },
+      "commands": [],
+      "cards": [],
+      "prerequisites": [
+        "An MCP integration named “RSS feeds” pointing at rss-feed.dsh.sh/mcp, a third-party service."
+      ],
+      "guide": {
+        "kind": "community"
+      },
+      "checkedOn": "2026-12-31"
+    },
+    {
+      "slug": "calm",
+      "source": "independent",
+      "repository": "https://github.com/yelenplays/infinitary-calm-panel",
+      "repositoryId": 1491868298,
+      "folder": "",
+      "name": "Calm",
+      "author": "yelenplays",
+      "summary": "A Pomodoro focus timer and a guided 4-7-8 breathing exercise.",
+      "categories": [
+        "focus-desktop"
+      ],
+      "tags": [
+        "timer",
+        "breathing",
+        "pomodoro"
+      ],
+      "version": "1.4.0",
+      "commit": "193f65e7268b9d7f69c5f69904c36a8da70218fc",
+      "release": {
+        "tag": "v1.4.0",
+        "publishedOn": "2026-12-31"
+      },
+      "license": {
+        "spdx": "MIT",
+        "path": "LICENSE",
+        "sha256": "3bbddb093bd29d12eb7a88009fa1f99135a66e9fa4ba71b78abfe465aaafd211"
+      },
+      "manifestSha256": "776c3bdcd3b50c894824cc0d43230895214a72ccb98405ddf295b0e7f95d8178",
+      "access": {
+        "reads": [],
+        "sql": [],
+        "moves": false,
+        "settings": [],
+        "integrations": [],
+        "storageBytes": null,
+        "offers": []
+      },
+      "commands": [
+        "Start focus block",
+        "Breathe 4-7-8"
+      ],
+      "cards": [],
+      "prerequisites": [],
+      "guide": {
+        "kind": "author",
+        "path": "README.md",
+        "anchor": "add-it-to-infinitary"
+      },
+      "checkedOn": "2026-12-31"
+    },
+    {
+      "slug": "claude-quota",
+      "source": "community",
+      "listingId": "claude-quota",
+      "repository": "https://github.com/ammfed/claude-quota",
+      "repositoryId": 1516471878,
+      "folder": "",
+      "name": "Claude quota",
+      "author": "ammfed",
+      "summary": "Shows what remains of each signed-in Claude account’s usage limit, with a button to refresh it.",
+      "categories": [
+        "accounts-usage"
+      ],
+      "tags": [
+        "claude",
+        "limits",
+        "quota"
+      ],
+      "version": "1.0.0",
+      "commit": "3731ae026ca498c8de5155df7ac9bca00c752fd6",
+      "firstListedOn": "2026-12-29",
+      "listedOn": "2026-12-29",
+      "license": {
+        "spdx": "MIT",
+        "path": "LICENSE",
+        "sha256": "0aba48e368ac401a3e3cd904de698f2c458eee9041fd87f6d43e8984092b39dd"
+      },
+      "manifestSha256": "c6401c3534b43f181558b843a06ce190f55b2baf3ce5dcd2a734ea4bec1e46a8",
+      "access": {
+        "reads": [
+          "quota.snapshot"
+        ],
+        "sql": [],
+        "moves": false,
+        "settings": [
+          "refresh-usage"
+        ],
+        "integrations": [],
+        "storageBytes": null,
+        "offers": []
+      },
+      "commands": [],
+      "cards": [],
+      "prerequisites": [
+        "A signed-in Claude account."
+      ],
+      "guide": {
+        "kind": "community"
+      },
+      "checkedOn": "2026-12-31"
+    },
+    {
+      "slug": "claude-usage",
+      "source": "community",
+      "listingId": "claude-usage",
+      "repository": "https://github.com/ShovonCodes/claude-usage",
+      "repositoryId": 1519187251,
+      "folder": "",
+      "name": "Claude usage",
+      "author": "ShovonCodes",
+      "summary": "Shows use of Claude’s 5-hour and 7-day limits, the pace toward each reset and when it comes.",
+      "categories": [
+        "accounts-usage"
+      ],
+      "tags": [
+        "claude",
+        "limits",
+        "pace"
+      ],
+      "version": "1.0.0",
+      "commit": "388a35d8778fc1028e78e7fccae725e12969f254",
+      "firstListedOn": "2026-12-31",
+      "listedOn": "2026-12-31",
+      "license": {
+        "spdx": "MIT",
+        "path": "LICENSE",
+        "sha256": "95a066272bafe30ebf276bf0a586216b04d691d749c9cd1897e99bb7948cbfe1"
+      },
+      "manifestSha256": "6238dff9d7bd9b285294eaddcb8a7fb5d5ed10c6cb7ba13b1bff10b4cfdd248b",
+      "access": {
+        "reads": [
+          "quota.snapshot"
+        ],
+        "sql": [],
+        "moves": false,
+        "settings": [],
+        "integrations": [],
+        "storageBytes": null,
+        "offers": []
+      },
+      "commands": [],
+      "cards": [],
+      "prerequisites": [
+        "A signed-in Claude account."
+      ],
+      "guide": {
+        "kind": "community"
+      },
+      "checkedOn": "2026-12-31"
+    },
+    {
+      "slug": "clock",
+      "source": "community",
+      "listingId": "clock",
+      "repository": "https://github.com/vikyw89/clock",
+      "repositoryId": 1519802120,
+      "folder": "",
+      "name": "Clock",
+      "author": "vikyw89",
+      "summary": "A dot-digit clock with the date, UTC offset and a bar of the day’s half hours.",
+      "categories": [
+        "focus-desktop"
+      ],
+      "tags": [
+        "clock",
+        "time",
+        "date"
+      ],
+      "version": "1.0.0",
+      "commit": "5aa2224e5a2ccfb1d76c81c242cd4d1f4923f3df",
+      "firstListedOn": "2026-12-31",
+      "listedOn": "2026-12-31",
+      "license": {
+        "spdx": "MIT",
+        "path": "LICENSE",
+        "sha256": "143747851fa608cd82d8b2220053a08786a73fd7462430d2dcaf15ff99047ae1"
+      },
+      "manifestSha256": "5647b0c2e54d069d5b137f11d8b2da506b7e34cb3ae85a560e13e69fe103b675",
+      "access": {
+        "reads": [],
+        "sql": [],
+        "moves": false,
+        "settings": [],
+        "integrations": [],
+        "storageBytes": null,
+        "offers": []
+      },
+      "commands": [],
+      "cards": [],
+      "prerequisites": [],
+      "guide": {
+        "kind": "community"
+      },
+      "checkedOn": "2026-12-31"
+    },
+    {
+      "slug": "clock-weather",
+      "source": "community",
+      "listingId": "clock-weather",
+      "repository": "https://github.com/ShovonCodes/clock-weather",
+      "repositoryId": 1519230418,
+      "folder": "",
+      "name": "Weather",
+      "author": "ShovonCodes",
+      "summary": "Weather and air quality for the city of your time zone, from Open-Meteo.",
+      "categories": [
+        "focus-desktop"
+      ],
+      "tags": [
+        "weather",
+        "air quality",
+        "forecast"
+      ],
+      "version": "1.0.0",
+      "commit": "b256aaa1b686acbb9e72850628889ed934dc01de",
+      "firstListedOn": "2026-12-31",
+      "listedOn": "2026-12-31",
+      "license": {
+        "spdx": "MIT",
+        "path": "LICENSE",
+        "sha256": "95a066272bafe30ebf276bf0a586216b04d691d749c9cd1897e99bb7948cbfe1"
+      },
+      "manifestSha256": "954400a9b555e9c8e34a372592a048647f50a2b7c6af5efef138230c7fff2e6b",
+      "access": {
+        "reads": [],
+        "sql": [],
+        "moves": false,
+        "settings": [],
+        "integrations": [
+          {
+            "integration": "open-meteo",
+            "actions": [
+              "geocoding",
+              "weather_forecast",
+              "air_quality"
+            ],
+            "events": [],
+            "why": "Reads the weather and air quality for the city of your time zone."
+          }
+        ],
+        "storageBytes": null,
+        "offers": []
+      },
+      "commands": [],
+      "cards": [],
+      "prerequisites": [
+        "An MCP server you add yourself, named “open-meteo”. The author’s guide runs a third-party npm package on your computer with Node.js 22 or later."
+      ],
+      "guide": {
+        "kind": "community"
+      },
+      "checkedOn": "2026-12-31"
+    },
+    {
+      "slug": "computer-load",
+      "source": "community",
+      "listingId": "computer-load",
+      "repository": "https://github.com/Rixter145/computer-load",
+      "repositoryId": 1518528089,
+      "folder": "",
+      "name": "Computer load",
+      "author": "Rixter145",
+      "summary": "Shows each computer’s load, tasks and accounts in use; reordering queued tasks drafts a request for you to send.",
+      "categories": [
+        "computers",
+        "work-progress"
+      ],
+      "tags": [
+        "cpu",
+        "memory",
+        "queue"
+      ],
+      "version": "1.0.1",
+      "commit": "bb7529e4481eb6fd27de2d5b65433f26c579a7f8",
+      "firstListedOn": "2026-12-30",
+      "listedOn": "2026-12-30",
+      "license": {
+        "spdx": "MIT",
+        "path": "LICENSE",
+        "sha256": "6de115ca50269fc057a21a2e61b5de369f6a4b5832aa3b705968b3447fd9f9ac"
+      },
+      "manifestSha256": "77502713c1e0ee98ba271d55b40eb35800571ac4e0abb8a61a05018f9eb3186e",
+      "access": {
+        "reads": [
+          "computers.resources",
+          "tasks.board"
+        ],
+        "sql": [
+          "v_usage_v1",
+          "v_tasks_v1"
+        ],
+        "moves": false,
+        "settings": [],
+        "integrations": [],
+        "storageBytes": null,
+        "offers": []
+      },
+      "commands": [
+        "Show or hide the computer load board"
+      ],
+      "cards": [
+        "Computer load"
+      ],
+      "prerequisites": [],
+      "guide": {
+        "kind": "community"
+      },
+      "checkedOn": "2026-12-31"
+    },
+    {
+      "slug": "computers",
+      "source": "community",
+      "listingId": "computers",
+      "repository": "https://github.com/andrecarocha/computers",
+      "repositoryId": 1516800335,
+      "folder": "",
+      "name": "Computers",
+      "author": "andrecarocha",
+      "summary": "Status, CPU, memory and disk for every connected computer, flagging low disk and memory.",
+      "categories": [
+        "computers"
+      ],
+      "tags": [
+        "cpu",
+        "memory",
+        "disk"
+      ],
+      "version": "1.0.0",
+      "commit": "d9e92397df2b265f74fb5c70403d790a5b478c98",
+      "firstListedOn": "2026-12-29",
+      "listedOn": "2026-12-29",
+      "license": {
+        "spdx": "MIT",
+        "path": "LICENSE",
+        "sha256": "955dbc6ba105f5f6661c2695c86a9d654f4deb261995aa026a2ecb90fcede892"
+      },
+      "manifestSha256": "a2a1c3bdd0b37b2bc584a83bbcf1d2181542bdad430924845cdb9dc6ab7f246d",
+      "access": {
+        "reads": [
+          "computers.resources"
+        ],
+        "sql": [],
+        "moves": false,
+        "settings": [],
+        "integrations": [],
+        "storageBytes": null,
+        "offers": []
+      },
+      "commands": [],
+      "cards": [],
+      "prerequisites": [],
+      "guide": {
+        "kind": "community"
+      },
+      "checkedOn": "2026-12-31"
+    },
+    {
+      "slug": "decisions",
+      "source": "community",
+      "listingId": "decisions",
+      "repository": "https://github.com/m-moravcik/decisions",
+      "repositoryId": 1517055730,
+      "folder": "",
+      "name": "Decisions",
+      "author": "m-moravcik",
+      "summary": "Counts your daily card decisions, shows what waits for a click and suggests clicks to save. Recognizes card kinds in English and Slovak.",
+      "categories": [
+        "decisions-delivery"
+      ],
+      "tags": [
+        "cards",
+        "decisions",
+        "statistics"
+      ],
+      "version": "1.0.0",
+      "commit": "d4c1b0dfa792be358dacf4031cf1060b70974367",
+      "firstListedOn": "2026-12-29",
+      "listedOn": "2026-12-29",
+      "license": {
+        "spdx": "MIT",
+        "path": "LICENSE",
+        "sha256": "9ad00342396cfb7684bb165e924eea2ed9dd247cd93c9c15dd3b2ae42a4342e9"
+      },
+      "manifestSha256": "ac8834c2ba809e648316c50361a22c468ce33bec407de2eed194a21c3b944709",
+      "access": {
+        "reads": [
+          "tasks.board",
+          "knowledge.directions"
+        ],
+        "sql": [
+          "v_cards_v1",
+          "v_card_answers_v1",
+          "v_card_threads_v1",
+          "v_tasks_v1",
+          "v_repos_v1"
+        ],
+        "moves": false,
+        "settings": [],
+        "integrations": [],
+        "storageBytes": null,
+        "offers": []
+      },
+      "commands": [
+        "Open the decisions overview"
+      ],
+      "cards": [
+        "Decisions on cards"
+      ],
+      "prerequisites": [],
+      "guide": {
+        "kind": "community"
+      },
+      "checkedOn": "2026-12-31"
+    },
+    {
+      "slug": "gh-activity",
+      "source": "community",
+      "listingId": "gh-activity",
+      "repository": "https://github.com/m-moravcik/gh-activity",
+      "repositoryId": 1517061525,
+      "folder": "",
+      "name": "GitHub activity",
+      "author": "m-moravcik",
+      "summary": "A year of one GitHub account’s contributions and today’s pull requests, grouped by repositories you choose.",
+      "categories": [
+        "decisions-delivery"
+      ],
+      "tags": [
+        "github",
+        "pull requests",
+        "contributions"
+      ],
+      "version": "1.1.0",
+      "commit": "bb4c2921c0d7744c1077e1970fce8ac35fecd817",
+      "firstListedOn": "2026-12-29",
+      "listedOn": "2026-12-31",
+      "license": {
+        "spdx": "MIT",
+        "path": "LICENSE",
+        "sha256": "9ad00342396cfb7684bb165e924eea2ed9dd247cd93c9c15dd3b2ae42a4342e9"
+      },
+      "manifestSha256": "cf694c5ee22cecc7edae5ab14eac35d8a254c1d27579297523a8d8ab08683c4e",
+      "access": {
+        "reads": [],
+        "sql": [],
+        "moves": false,
+        "settings": [],
+        "integrations": [
+          {
+            "integration": "github",
+            "actions": [
+              "read"
+            ],
+            "events": [],
+            "why": "Counts the contributions of one connected GitHub account over the last year and reads today's pull requests in the repositories it can see."
+          }
+        ],
+        "storageBytes": null,
+        "offers": []
+      },
+      "commands": [],
+      "cards": [],
+      "prerequisites": [
+        "A connected GitHub integration."
+      ],
+      "guide": {
+        "kind": "community"
+      },
+      "checkedOn": "2026-12-31"
+    },
+    {
+      "slug": "infinitary-panel-computers",
+      "source": "community",
+      "listingId": "infinitary-panel-computers",
+      "repository": "https://github.com/kunchenguid/infinitary-panel-computers",
+      "repositoryId": 1515777625,
+      "folder": "",
+      "name": "infinitary-panel-computers",
+      "author": "kunchenguid",
+      "summary": "CPU, memory, disk and, where available, GPU use across connected computers.",
+      "categories": [
+        "computers"
+      ],
+      "tags": [
+        "cpu",
+        "gpu",
+        "memory"
+      ],
+      "version": "1.0.0",
+      "commit": "d768aa43de771dea143fed7307e12057beed7ea5",
+      "firstListedOn": "2026-12-28",
+      "listedOn": "2026-12-28",
+      "license": {
+        "spdx": "MIT",
+        "path": "LICENSE",
+        "sha256": "1b962d20f826f6a758c737f8aa4e8e76dc719b8aa78fcfacdfb46681bb36c2f4"
+      },
+      "manifestSha256": "a3ced6e2ec925643559cd314626c802f927d132349b23615e4425cc6a7bc45b5",
+      "access": {
+        "reads": [
+          "computers.resources"
+        ],
+        "sql": [],
+        "moves": false,
+        "settings": [],
+        "integrations": [],
+        "storageBytes": null,
+        "offers": []
+      },
+      "commands": [],
+      "cards": [],
+      "prerequisites": [],
+      "guide": {
+        "kind": "community"
+      },
+      "checkedOn": "2026-12-31"
+    },
+    {
+      "slug": "model-usage",
+      "source": "community",
+      "listingId": "model-usage",
+      "repository": "https://github.com/leo1oel/model-usage",
+      "repositoryId": 1516064088,
+      "folder": "",
+      "name": "Model usage",
+      "author": "leo1oel",
+      "summary": "A ring for each account and limit window showing the share left, reset time and pace.",
+      "categories": [
+        "accounts-usage"
+      ],
+      "tags": [
+        "limits",
+        "quota",
+        "rings"
+      ],
+      "version": "1.0.1",
+      "commit": "f14a79b1de6cad511632615b7b4b950f84eaa964",
+      "firstListedOn": "2026-12-29",
+      "listedOn": "2026-12-29",
+      "license": {
+        "spdx": "MIT",
+        "path": "LICENSE",
+        "sha256": "c989ae9c120037178752123d0554d7212483e37395f29f02cd9c8112c91d13a3"
+      },
+      "manifestSha256": "32d76db16683ad1ede148b6615d96c2b3057421cf31f3fff33f3e1bee5b69ba7",
+      "access": {
+        "reads": [
+          "quota.snapshot"
+        ],
+        "sql": [],
+        "moves": false,
+        "settings": [],
+        "integrations": [],
+        "storageBytes": null,
+        "offers": []
+      },
+      "commands": [],
+      "cards": [],
+      "prerequisites": [
+        "Connected AI accounts whose limits Infinitary can read."
+      ],
+      "guide": {
+        "kind": "community"
+      },
+      "checkedOn": "2026-12-31"
+    },
+    {
+      "slug": "pomodoro",
+      "source": "community",
+      "listingId": "pomodoro",
+      "repository": "https://github.com/zachuri/pomodoro",
+      "repositoryId": 1519249485,
+      "folder": "",
+      "name": "Pomodoro",
+      "author": "zachuri",
+      "summary": "A quiet focus and break timer with presets and finish prompts.",
+      "categories": [
+        "focus-desktop"
+      ],
+      "tags": [
+        "timer",
+        "break",
+        "pomodoro"
+      ],
+      "version": "1.0.0",
+      "commit": "2955b05551ddbbb4e9b349685d7971e3e90aa39c",
+      "firstListedOn": "2026-12-31",
+      "listedOn": "2026-12-31",
+      "license": {
+        "spdx": "MIT",
+        "path": "LICENSE",
+        "sha256": "732b1497a4f2723a00dc011d65716866084aa55fdefea759f3e6ce8a94d9a735"
+      },
+      "manifestSha256": "ad949997d2d8dc4cb28b30cc045d02cb44a0866617acf1f1db7937c93d1c9367",
+      "access": {
+        "reads": [],
+        "sql": [],
+        "moves": false,
+        "settings": [],
+        "integrations": [],
+        "storageBytes": null,
+        "offers": []
+      },
+      "commands": [],
+      "cards": [],
+      "prerequisites": [],
+      "guide": {
+        "kind": "community"
+      },
+      "checkedOn": "2026-12-31"
+    },
+    {
+      "slug": "projects",
+      "source": "community",
+      "listingId": "projects",
+      "repository": "https://github.com/ammfed/projects",
+      "repositoryId": 1516472007,
+      "folder": "",
+      "name": "Projects",
+      "author": "ammfed",
+      "summary": "Open projects with their tasks ordered by dependency, their phase and stalled flags.",
+      "categories": [
+        "work-progress"
+      ],
+      "tags": [
+        "projects",
+        "tasks",
+        "stalled"
+      ],
+      "version": "1.0.0",
+      "commit": "1452f4dc2fe382995fa05aa32beb05a89c619a51",
+      "firstListedOn": "2026-12-29",
+      "listedOn": "2026-12-29",
+      "license": {
+        "spdx": "MIT",
+        "path": "LICENSE",
+        "sha256": "0aba48e368ac401a3e3cd904de698f2c458eee9041fd87f6d43e8984092b39dd"
+      },
+      "manifestSha256": "a68ba1bd888b64e4604fa6f408ad8f27e4e4394af5e4be79f4d531eed4c24d40",
+      "access": {
+        "reads": [
+          "tasks.board"
+        ],
+        "sql": [],
+        "moves": false,
+        "settings": [],
+        "integrations": [],
+        "storageBytes": null,
+        "offers": []
+      },
+      "commands": [],
+      "cards": [],
+      "prerequisites": [],
+      "guide": {
+        "kind": "community"
+      },
+      "checkedOn": "2026-12-31"
+    },
+    {
+      "slug": "queue-backlog",
+      "source": "community",
+      "listingId": "queue-backlog",
+      "repository": "https://github.com/hsuperman/queue-backlog",
+      "repositoryId": 1519716466,
+      "folder": "",
+      "name": "Task counts",
+      "author": "hsuperman",
+      "summary": "Counts open tasks by what each is doing or waiting for, warning when a stalled one blocks others.",
+      "categories": [
+        "work-progress"
+      ],
+      "tags": [
+        "tasks",
+        "backlog",
+        "counts"
+      ],
+      "version": "1.0.0",
+      "commit": "78a1219194585faa07a4c81a82807b7e1b497d51",
+      "firstListedOn": "2026-12-31",
+      "listedOn": "2026-12-31",
+      "license": {
+        "spdx": "MIT",
+        "path": "LICENSE",
+        "sha256": "316fe26bd485a9a56c42196656c03112633e8a85c757de23c30bb45b1e1a6b81"
+      },
+      "manifestSha256": "86391e3008d030f33b3f4b53d27a353577c299e9c8f9488cbbf86b713458a706",
+      "access": {
+        "reads": [
+          "tasks.board",
+          "batches.list"
+        ],
+        "sql": [],
+        "moves": false,
+        "settings": [],
+        "integrations": [],
+        "storageBytes": null,
+        "offers": []
+      },
+      "commands": [],
+      "cards": [],
+      "prerequisites": [],
+      "guide": {
+        "kind": "community"
+      },
+      "checkedOn": "2026-12-31"
+    },
+    {
+      "slug": "ship-status",
+      "source": "community",
+      "listingId": "ship-status",
+      "repository": "https://github.com/DrCrinkle/ship-status",
+      "repositoryId": 1516011850,
+      "folder": "",
+      "name": "Ship status",
+      "author": "DrCrinkle",
+      "summary": "One overview of task counts, computer load, provider limits and waiting decisions.",
+      "categories": [
+        "decisions-delivery",
+        "work-progress"
+      ],
+      "tags": [
+        "overview",
+        "status",
+        "limits"
+      ],
+      "version": "1.0.0",
+      "commit": "bbe0f3184024bfa08cb108c7640e9e470c3bd5fe",
+      "firstListedOn": "2026-12-29",
+      "listedOn": "2026-12-29",
+      "license": {
+        "spdx": "MIT",
+        "path": "LICENSE",
+        "sha256": "0c7ae8ac9dd4fd14f542586aa58d9637492190a29e594ef8cd3db0c2675808c3"
+      },
+      "manifestSha256": "cc31c7417ccf48492e5edc63583aae5358bcfac641471e34ba50097aa1868d0e",
+      "access": {
+        "reads": [
+          "tasks.board",
+          "computers.resources",
+          "quota.snapshot"
+        ],
+        "sql": [],
+        "moves": false,
+        "settings": [],
+        "integrations": [],
+        "storageBytes": null,
+        "offers": []
+      },
+      "commands": [],
+      "cards": [],
+      "prerequisites": [
+        "Connected AI accounts whose limits Infinitary can read."
+      ],
+      "guide": {
+        "kind": "community"
+      },
+      "checkedOn": "2026-12-31"
+    },
+    {
+      "slug": "subscription-usage",
+      "source": "community",
+      "listingId": "subscription-usage",
+      "repository": "https://github.com/vikyw89/subscription-usage",
+      "repositoryId": 1519792672,
+      "folder": "",
+      "name": "Subscription usage",
+      "author": "vikyw89",
+      "summary": "How much of each AI subscription’s allowance remains and whether the pace is even.",
+      "categories": [
+        "accounts-usage"
+      ],
+      "tags": [
+        "subscriptions",
+        "limits",
+        "pace"
+      ],
+      "version": "1.0.0",
+      "commit": "3bfc5f31a2ba10a0b68b14da1f728bdf92df6335",
+      "firstListedOn": "2026-12-31",
+      "listedOn": "2026-12-31",
+      "license": {
+        "spdx": "MIT",
+        "path": "LICENSE",
+        "sha256": "143747851fa608cd82d8b2220053a08786a73fd7462430d2dcaf15ff99047ae1"
+      },
+      "manifestSha256": "7afcf79940cdb5d6e15c107def5ad06c91a0129b70b97d26ceb788024485ef55",
+      "access": {
+        "reads": [
+          "quota.snapshot"
+        ],
+        "sql": [],
+        "moves": false,
+        "settings": [],
+        "integrations": [],
+        "storageBytes": null,
+        "offers": []
+      },
+      "commands": [],
+      "cards": [],
+      "prerequisites": [
+        "Connected AI accounts whose limits Infinitary can read."
+      ],
+      "guide": {
+        "kind": "community"
+      },
+      "checkedOn": "2026-12-31"
+    },
+    {
+      "slug": "subscriptions-and-computers",
+      "source": "community",
+      "listingId": "subscriptions-and-computers",
+      "repository": "https://github.com/soydachi/subscriptions-and-computers",
+      "repositoryId": 1518088970,
+      "folder": "",
+      "name": "Subscriptions and computers",
+      "author": "soydachi",
+      "summary": "AI account limits, API budgets and every computer’s load, memory and disk in one panel.",
+      "categories": [
+        "accounts-usage",
+        "computers"
+      ],
+      "tags": [
+        "budgets",
+        "limits",
+        "disk"
+      ],
+      "version": "1.0.1",
+      "commit": "06e586b72c9e40f99449e97a286fb5ffafc8ba01",
+      "firstListedOn": "2026-12-30",
+      "listedOn": "2026-12-30",
+      "license": {
+        "spdx": "MIT",
+        "path": "LICENSE",
+        "sha256": "bb903e2de72a057f2c2c8c4d209578737d2d7a2dabcc710e0813c7a849660811"
+      },
+      "manifestSha256": "e91783b2fa87a4ef1bd1b7c2b17d7bd708fffa728b9787ddba1a8daded415c2e",
+      "access": {
+        "reads": [
+          "quota.snapshot",
+          "computers.resources"
+        ],
+        "sql": [],
+        "moves": false,
+        "settings": [],
+        "integrations": [],
+        "storageBytes": null,
+        "offers": []
+      },
+      "commands": [],
+      "cards": [],
+      "prerequisites": [
+        "Connected AI accounts whose limits Infinitary can read."
+      ],
+      "guide": {
+        "kind": "community"
+      },
+      "checkedOn": "2026-12-31"
+    },
+    {
+      "slug": "task-cards",
+      "source": "community",
+      "listingId": "task-cards",
+      "repository": "https://github.com/leo1oel/task-cards",
+      "repositoryId": 1516064201,
+      "folder": "",
+      "name": "Task cards",
+      "author": "leo1oel",
+      "summary": "Live tasks as cards colored by computer, with recorded steps and a way to start backlog work.",
+      "categories": [
+        "work-progress"
+      ],
+      "tags": [
+        "tasks",
+        "cards",
+        "steps"
+      ],
+      "version": "1.0.0",
+      "commit": "e501bbb0d2a08a7f3be3376c8c434286841638cb",
+      "firstListedOn": "2026-12-29",
+      "listedOn": "2026-12-29",
+      "license": {
+        "spdx": "MIT",
+        "path": "LICENSE",
+        "sha256": "c989ae9c120037178752123d0554d7212483e37395f29f02cd9c8112c91d13a3"
+      },
+      "manifestSha256": "aca05cdcd34dac7ab37bd262738adf59e88100ab8d7b10f79374e569525956ec",
+      "access": {
+        "reads": [
+          "tasks.board",
+          "tasks.detail",
+          "computers.resources"
+        ],
+        "sql": [],
+        "moves": true,
+        "settings": [],
+        "integrations": [],
+        "storageBytes": null,
+        "offers": []
+      },
+      "commands": [],
+      "cards": [],
+      "prerequisites": [],
+      "guide": {
+        "kind": "community"
+      },
+      "checkedOn": "2026-12-31"
+    },
+    {
+      "slug": "task-cycle-time",
+      "source": "community",
+      "listingId": "task-cycle-time",
+      "repository": "https://github.com/upnorthmedia/task-cycle-time",
+      "repositoryId": 1518738360,
+      "folder": "",
+      "name": "Usage Breakdown",
+      "author": "upnorthmedia",
+      "summary": "Seven days of task time by stage, recorded tokens and estimated spend for each project.",
+      "categories": [
+        "accounts-usage",
+        "decisions-delivery"
+      ],
+      "tags": [
+        "tokens",
+        "spend",
+        "cycle time"
+      ],
+      "version": "1.0.0",
+      "commit": "47884a6058843687e66420e890ebdbb9f64018cb",
+      "firstListedOn": "2026-12-30",
+      "listedOn": "2026-12-30",
+      "license": {
+        "spdx": "MIT",
+        "path": "LICENSE",
+        "sha256": "83b8a475135e90af99d99dd484b44df65e54b9f5410f65b6704294484ce95d96"
+      },
+      "manifestSha256": "686100e39286f36d89974b928c531b11acdcccdb864fa49d6a81dcc51cf73d28",
+      "access": {
+        "reads": [],
+        "sql": [
+          "v_task_time_v1",
+          "v_tasks_v1",
+          "v_usage_v1",
+          "v_projects_v1"
+        ],
+        "moves": false,
+        "settings": [],
+        "integrations": [],
+        "storageBytes": null,
+        "offers": []
+      },
+      "commands": [],
+      "cards": [],
+      "prerequisites": [],
+      "guide": {
+        "kind": "community"
+      },
+      "checkedOn": "2026-12-31"
+    },
+    {
+      "slug": "theme-toggle",
+      "source": "community",
+      "listingId": "theme-toggle",
+      "repository": "https://github.com/sadik1121/theme-toggle",
+      "repositoryId": 1518965965,
+      "folder": "",
+      "name": "Theme",
+      "author": "sadik1121",
+      "summary": "One switch between Infinitary’s light and dark themes.",
+      "categories": [
+        "focus-desktop"
+      ],
+      "tags": [
+        "theme",
+        "dark mode",
+        "light"
+      ],
+      "version": "1.0.0",
+      "commit": "f418963333192afbc3da49b0d597a5c81ff5934a",
+      "firstListedOn": "2026-12-31",
+      "listedOn": "2026-12-31",
+      "license": {
+        "spdx": "MIT",
+        "path": "LICENSE",
+        "sha256": "5dce16a7a39084aadf07f649ca9c5ef17e919496a5d8cb1a17679e1f7d71b6a6"
+      },
+      "manifestSha256": "19d2af18099e72b769196a0be936295ff71a604d31b244de03b9f3332f13b3af",
+      "access": {
+        "reads": [],
+        "sql": [],
+        "moves": false,
+        "settings": [
+          "theme"
+        ],
+        "integrations": [],
+        "storageBytes": null,
+        "offers": []
+      },
+      "commands": [],
+      "cards": [],
+      "prerequisites": [],
+      "guide": {
+        "kind": "community"
+      },
+      "checkedOn": "2026-12-31"
+    },
+    {
+      "slug": "velocity",
+      "source": "community",
+      "listingId": "velocity",
+      "repository": "https://github.com/leecalcote/velocity",
+      "repositoryId": 1517339337,
+      "folder": "",
+      "name": "Velocity",
+      "author": "leecalcote",
+      "summary": "Completed tasks and merged pull requests by hour and day, from your own record.",
+      "categories": [
+        "decisions-delivery"
+      ],
+      "tags": [
+        "throughput",
+        "pull requests",
+        "chart"
+      ],
+      "version": "2.0.0",
+      "commit": "b7365b239a6089b4e897cbdb3b180cf9d2d81bbd",
+      "firstListedOn": "2026-12-29",
+      "listedOn": "2026-12-30",
+      "license": {
+        "spdx": "MIT",
+        "path": "LICENSE",
+        "sha256": "66ffe2935474d44e517e672065ee3bbaa3b42fe977bbdca60f1a3255a04e5ed7"
+      },
+      "manifestSha256": "44d8c9c044a487c29aae144c39e41b5aa82cc63e1c903123eb5e4e605bfddc1a",
+      "access": {
+        "reads": [],
+        "sql": [
+          "v_tasks_v1",
+          "v_task_events_v1"
+        ],
+        "moves": false,
+        "settings": [],
+        "integrations": [],
+        "storageBytes": null,
+        "offers": []
+      },
+      "commands": [
+        "Show velocity by day and hour"
+      ],
+      "cards": [
+        "Velocity by day and hour"
+      ],
+      "prerequisites": [],
+      "guide": {
+        "kind": "community"
+      },
+      "checkedOn": "2026-12-31"
+    },
+    {
+      "slug": "weekly-limits",
+      "source": "community",
+      "listingId": "weekly-limits",
+      "repository": "https://github.com/m-moravcik/weekly-limits",
+      "repositoryId": 1517059113,
+      "folder": "",
+      "name": "Usage limits",
+      "author": "m-moravcik",
+      "summary": "Each AI account’s limit windows, pay-per-use budgets, token counts and an optional spend row.",
+      "categories": [
+        "accounts-usage"
+      ],
+      "tags": [
+        "limits",
+        "tokens",
+        "budgets"
+      ],
+      "version": "1.2.0",
+      "commit": "3498e9df5a23c04d081205f3ead909345c8069a1",
+      "firstListedOn": "2026-12-29",
+      "listedOn": "2026-12-31",
+      "license": {
+        "spdx": "MIT",
+        "path": "LICENSE",
+        "sha256": "9ad00342396cfb7684bb165e924eea2ed9dd247cd93c9c15dd3b2ae42a4342e9"
+      },
+      "manifestSha256": "c608887d1756ed289bf876cc80d2fc24584098df7b82e51a84168e00dbe47fd5",
+      "access": {
+        "reads": [
+          "quota.snapshot"
+        ],
+        "sql": [
+          "v_usage_v1"
+        ],
+        "moves": false,
+        "settings": [],
+        "integrations": [],
+        "storageBytes": null,
+        "offers": []
+      },
+      "commands": [],
+      "cards": [],
+      "prerequisites": [
+        "Connected AI accounts whose limits Infinitary can read."
+      ],
+      "guide": {
+        "kind": "community"
+      },
+      "checkedOn": "2026-12-31"
+    },
+    {
+      "slug": "workflow-timeline",
+      "source": "community",
+      "listingId": "workflow-timeline",
+      "repository": "https://github.com/ammfed/workflow-timeline",
+      "repositoryId": 1516472071,
+      "folder": "",
+      "name": "Workflow timeline",
+      "author": "ammfed",
+      "summary": "A timeline of each project’s tasks by workflow phase, with lines to blockers.",
+      "categories": [
+        "work-progress"
+      ],
+      "tags": [
+        "timeline",
+        "projects",
+        "blockers"
+      ],
+      "version": "1.0.0",
+      "commit": "5f5d9b0dfe7adaab03e2ce7be82b8dcdd2b88546",
+      "firstListedOn": "2026-12-29",
+      "listedOn": "2026-12-29",
+      "license": {
+        "spdx": "MIT",
+        "path": "LICENSE",
+        "sha256": "0aba48e368ac401a3e3cd904de698f2c458eee9041fd87f6d43e8984092b39dd"
+      },
+      "manifestSha256": "a24f3936eb56ae78d95e98e82f20c3421fb833f5e2ac120caf2a5f21493f4d49",
+      "access": {
+        "reads": [
+          "tasks.board"
+        ],
+        "sql": [
+          "v_tasks_v1",
+          "v_task_tags_v1",
+          "v_task_links_v1",
+          "v_projects_v1"
+        ],
+        "moves": false,
+        "settings": [],
+        "integrations": [],
+        "storageBytes": null,
+        "offers": []
+      },
+      "commands": [],
+      "cards": [],
+      "prerequisites": [],
+      "guide": {
+        "kind": "community"
+      },
+      "checkedOn": "2026-12-31"
+    },
+    {
+      "slug": "working",
+      "source": "community",
+      "listingId": "working",
+      "repository": "https://github.com/eboziev/working",
+      "repositoryId": 1519198526,
+      "folder": "",
+      "name": "Working",
+      "author": "eboziev",
+      "summary": "Running and idle tasks at a glance: last step, stage, computer, model and open questions.",
+      "categories": [
+        "work-progress"
+      ],
+      "tags": [
+        "tasks",
+        "running",
+        "status"
+      ],
+      "version": "1.0.0",
+      "commit": "865484fca3872bbd50edafcde2fea0d9e1b5dd8a",
+      "firstListedOn": "2026-12-31",
+      "listedOn": "2026-12-31",
+      "license": {
+        "spdx": "MIT",
+        "path": "LICENSE",
+        "sha256": "8002b21fe55118936df9e65a1d75cb2e6bfa4715053c43a6d012c02344dc797f"
+      },
+      "manifestSha256": "282072edc0999be85015bb027a0a34876668bde300f3c7e3a968d6735eea78c7",
+      "access": {
+        "reads": [
+          "tasks.board",
+          "computers.resources"
+        ],
+        "sql": [
+          "v_task_events_v1",
+          "v_cards_v1",
+          "v_card_threads_v1"
+        ],
+        "moves": false,
+        "settings": [],
+        "integrations": [],
+        "storageBytes": null,
+        "offers": []
+      },
+      "commands": [],
+      "cards": [],
+      "prerequisites": [],
+      "guide": {
+        "kind": "community"
+      },
+      "checkedOn": "2026-12-31"
+    }
+  ],
+  "excluded": [
+    {
+      "listingId": "adhd-card-wording",
+      "reason": "a runbook, not a standalone panel"
+    },
+    {
+      "listingId": "bug-echo",
+      "reason": "a runbook, not a standalone panel"
+    },
+    {
+      "listingId": "create-tech-design",
+      "reason": "a runbook, not a standalone panel"
+    },
+    {
+      "listingId": "decision-log",
+      "reason": "a runbook, not a standalone panel"
+    },
+    {
+      "listingId": "formal-verification-lean",
+      "reason": "a runbook, not a standalone panel"
+    },
+    {
+      "listingId": "grill-me",
+      "reason": "a runbook, not a standalone panel"
+    },
+    {
+      "listingId": "knowledge-on-decisions",
+      "reason": "a runbook, not a standalone panel"
+    },
+    {
+      "listingId": "sample-spelling-alphabet",
+      "reason": "withdrawn upstream"
+    },
+    {
+      "listingId": "workload-limits",
+      "reason": "a runbook, not a standalone panel"
+    },
+    {
+      "listingId": "zero-to-one",
+      "reason": "withdrawn upstream"
+    },
+    {
+      "repository": "https://github.com/nsideris/infinitary-decision-queue",
+      "reason": "a candidate seen in research, not yet reviewed"
+    }
+  ],
+  "held": [],
+  "blocked": [
+    {
+      "repositoryId": 1422452335,
+      "folder": "sample-spelling-alphabet",
+      "listingId": "sample-spelling-alphabet",
+      "reason": "withdrawn upstream (author)",
+      "since": "2026-12-31"
+    },
+    {
+      "repositoryId": 1516472918,
+      "folder": "",
+      "listingId": "zero-to-one",
+      "reason": "withdrawn upstream (author)",
+      "since": "2026-12-31"
+    }
+  ]
+}
