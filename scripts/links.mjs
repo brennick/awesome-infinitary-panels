@@ -1,7 +1,9 @@
 // Asks every external link in the built page and README for an answer.
-import { read } from "./files.mjs";
+import { siteOf } from "../src/catalog.mjs";
+import { read, readJson } from "./files.mjs";
 
-const HOSTS = new Set(["github.com", "docs.getinfinitary.com"]);
+const site = siteOf(readJson("data/catalog.json"));
+const HOSTS = new Set(["github.com", "docs.getinfinitary.com", "awesome.re", ...(site ? [new URL(site).hostname] : [])]);
 const found = `${read("docs/index.html")}\n${read("README.md")}`.matchAll(/https:\/\/[^\s"<>()]+/g);
 const links = [...new Set([...found].map((m) => m[0].replaceAll("&amp;", "&").split("#")[0].replace(/[.,]$/, "")))];
 let broken = 0;

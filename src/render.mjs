@@ -1,6 +1,6 @@
 // Both published views come from here, so they cannot disagree. Output depends
 // on the catalog alone: no clock and no network.
-import { ACCESS_KINDS, CATEGORIES, SOURCES, accessKinds, linksOf } from "./catalog.mjs";
+import { ACCESS_KINDS, CATEGORIES, SOURCES, accessKinds, linksOf, siteOf } from "./catalog.mjs";
 
 const html = (value) => String(value).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 // GitHub renders raw HTML and autolinks inside Markdown, so both are neutralized.
@@ -69,37 +69,40 @@ const groups = (catalog) => Object.entries(CATEGORIES)
   .filter((group) => group.panels.length);
 
 const NOTICE = "This is an unofficial list. A listing means the license and declared access were read at one commit. It is not a security review or an endorsement: read a panel’s source before you add it.";
+const OWNERSHIP = "Summaries are written for this directory. Each panel belongs to its author under the license linked beside it. No pictures or panel code are copied here.";
 
+// One line per panel keeps the whole list readable where the repository is
+// opened; everything else about a panel is one link away, on its card on the site.
 function readme(catalog) {
+  const site = siteOf(catalog);
+  const listed = groups(catalog);
+  const entry = (panel) => {
+    const links = linksOf(panel);
+    const summary = /[.!?]$/.test(panel.summary) ? panel.summary : `${panel.summary}.`;
+    // No space after the summary breaks, so a narrow page wraps the author, license and details as one.
+    const details = site ? `&nbsp;·&nbsp;[Details](${site}#panel-${panel.slug})` : "";
+    return `- [${md(panel.name)}](${links.repository}) - ${md(summary)} By&nbsp;[${md(panel.author)}](${links.author})&nbsp;·&nbsp;[${panel.license.spdx}](${links.license})${details}`;
+  };
+  const pointer = site
+    ? ` **Details** beside an entry opens its declared access, requirements, checked version and installation steps in the [searchable directory](${site}).`
+    : "";
   const out = [
-    "# Awesome Infinitary panels", "",
-    "Open-source panels for [Infinitary](https://github.com/infinitary-labs/infinitary-apps), from its Community list and from individually reviewed independent repositories.", "",
+    "# Awesome Infinitary panels [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)", "",
+    "> Open-source panels for [Infinitary](https://github.com/infinitary-labs/infinitary-apps), from its Community list and from individually reviewed independent repositories.", "",
     NOTICE, "",
-    `${catalog.panels.length} panels. Last checked ${catalog.checkedOn} against [registry revision ${catalog.registry.revision.slice(0, 7)}](https://github.com/infinitary-labs/infinitary-apps/tree/${catalog.registry.revision}). If that date is more than a week old, treat the list as out of date.`, "",
-    "[Suggest a panel, correct an entry or ask for removal](CONTRIBUTING.md)", "",
-    ...groups(catalog).map((g) => `- [${g.label}](#${g.label.toLowerCase().replaceAll(" ", "-")})`), "",
+    `${catalog.panels.length} panels, last checked ${catalog.checkedOn}. If that date is more than a week old, treat the list as out of date.${pointer}`, "",
+    "## Contents", "",
+    ...listed.map((g) => `- [${g.label}](#${g.label.toLowerCase().replaceAll(" ", "-")})`), "",
   ];
-  for (const group of groups(catalog)) {
-    out.push(`## ${group.label}`, "");
-    for (const panel of group.panels) {
-      const links = linksOf(panel);
-      out.push(
-        `<a id="panel-${panel.slug}"></a>`, "",
-        `### ${md(panel.name)}`, "",
-        md(panel.summary), "",
-        `- ${SOURCES[panel.source]} · by [${md(panel.author)}](${links.author}) · version ${md(panel.version)} at [\`${panel.commit.slice(0, 7)}\`](${links.source})`,
-        `- Categories: ${panel.categories.map((c) => CATEGORIES[c]).join(", ")}`,
-        `- License: [${panel.license.spdx}](${links.license})`,
-        ...accessLines(panel).map(([label, text]) => `- ${label}: ${md(text)}`),
-        `- Before you add it: ${panel.prerequisites.length ? panel.prerequisites.map(md).join(" ") : "nothing beyond Infinitary"}`,
-        `- ${dates(panel)}`,
-        `- [Repository](${links.repository}) · [Checked source](${links.source}) · [Manifest](${links.manifest}) · [Installation guide](${links.guide})`,
-        `- To install: ${md(installWords(panel))}`,
-        "",
-      );
-    }
-  }
-  return `${out.join("\n")}`;
+  for (const group of listed) out.push(`## ${group.label}`, "", ...group.panels.map(entry), "");
+  out.push(
+    "## Contributing", "",
+    "[Suggest a panel, correct an entry or ask for removal](CONTRIBUTING.md).", "",
+    "## Footnotes", "",
+    `- Last checked against [registry revision ${catalog.registry.revision.slice(0, 7)}](https://github.com/infinitary-labs/infinitary-apps/tree/${catalog.registry.revision}).`,
+    `- ${OWNERSHIP}`, "",
+  );
+  return out.join("\n");
 }
 
 function card(panel) {
@@ -172,7 +175,7 @@ ${g.panels.map(card).join("\n")}
 </div>
 </section>`).join("\n")}
 </main>
-<footer><p>Summaries are written for this directory. Each panel belongs to its author under the license linked beside it. No pictures or panel code are copied here.</p></footer>`, true);
+<footer><p>${OWNERSHIP}</p></footer>`, true);
 }
 
 function contributing(catalog) {
