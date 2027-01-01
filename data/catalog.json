@@ -2,10 +2,10 @@
   "version": 1,
   "repository": "https://github.com/brennick/awesome-infinitary-panels",
   "registry": {
-    "revision": "001118345158575929f65d3082d06caa171ef73d",
-    "committedAt": "2026-12-31T19:18:22Z"
+    "revision": "9ee509c2d7bc93921274ebffa96eb5492f883a11",
+    "committedAt": "2027-01-01T12:41:15Z"
   },
-  "checkedOn": "2026-12-31",
+  "checkedOn": "2027-01-01",
   "panels": [
     {
       "slug": "active-models",
@@ -1115,6 +1115,57 @@
         "kind": "community"
       },
       "checkedOn": "2026-12-31"
+    },
+    {
+      "slug": "usage-by-model",
+      "source": "community",
+      "listingId": "usage-by-model",
+      "repository": "https://github.com/EirikHaughom/usage-by-model",
+      "repositoryId": 1520519418,
+      "folder": "",
+      "name": "Usage by model",
+      "author": "EirikHaughom",
+      "summary": "Tokens and estimated cost of each AI model you used, for a period you choose, and how much of your plan’s allowance is left.",
+      "categories": [
+        "accounts-usage"
+      ],
+      "tags": [
+        "usage",
+        "tokens",
+        "cost"
+      ],
+      "version": "1.0.0",
+      "commit": "3fb0d3293278bfb0bd3afb697bf9c1a1d50659aa",
+      "firstListedOn": "2027-01-01",
+      "listedOn": "2027-01-01",
+      "license": {
+        "spdx": "MIT",
+        "path": "LICENSE",
+        "sha256": "b99b13ea6cb370d75512870a38381d1c552e2dc4b432095f10bbdfa2412acfa5"
+      },
+      "manifestSha256": "43200ded2aef480002a6a47dbca096fd7ba88ec5fdd7f4b6dae6de1469a2b3b6",
+      "access": {
+        "reads": [
+          "quota.snapshot"
+        ],
+        "sql": [
+          "v_usage_v1"
+        ],
+        "moves": false,
+        "settings": [],
+        "integrations": [],
+        "storageBytes": null,
+        "offers": []
+      },
+      "commands": [],
+      "cards": [],
+      "prerequisites": [
+        "Connected AI accounts whose limits Infinitary can read."
+      ],
+      "guide": {
+        "kind": "community"
+      },
+      "checkedOn": "2027-01-01"
     },
     {
       "slug": "velocity",

@@ -4,7 +4,7 @@
 
 This is an unofficial list. A listing means the license and declared access were read at one commit. It is not a security review or an endorsement: read a panel’s source before you add it.
 
-26 panels, last checked 2026-12-31. If that date is more than a week old, treat the list as out of date. **Details** beside an entry opens its declared access, requirements, checked version and installation steps in the [searchable directory](https://brennick.github.io/awesome-infinitary-panels/).
+27 panels, last checked 2027-01-01. If that date is more than a week old, treat the list as out of date. **Details** beside an entry opens its declared access, requirements, checked version and installation steps in the [searchable directory](https://brennick.github.io/awesome-infinitary-panels/).
 
 ## Contents
 
@@ -31,6 +31,7 @@ This is an unofficial list. A listing means the license and declared access were
 - [Subscription usage](https://github.com/vikyw89/subscription-usage) - How much of each AI subscription’s allowance remains and whether the pace is even. By&nbsp;[vikyw89](https://github.com/vikyw89)&nbsp;·&nbsp;[MIT](https://github.com/vikyw89/subscription-usage/blob/3bfc5f31a2ba10a0b68b14da1f728bdf92df6335/LICENSE)&nbsp;·&nbsp;[Details](https://brennick.github.io/awesome-infinitary-panels/#panel-subscription-usage)
 - [Subscriptions and computers](https://github.com/soydachi/subscriptions-and-computers) - AI account limits, API budgets and every computer’s load, memory and disk in one panel. By&nbsp;[soydachi](https://github.com/soydachi)&nbsp;·&nbsp;[MIT](https://github.com/soydachi/subscriptions-and-computers/blob/06e586b72c9e40f99449e97a286fb5ffafc8ba01/LICENSE)&nbsp;·&nbsp;[Details](https://brennick.github.io/awesome-infinitary-panels/#panel-subscriptions-and-computers)
 - [Usage Breakdown](https://github.com/upnorthmedia/task-cycle-time) - Seven days of task time by stage, recorded tokens and estimated spend for each project. By&nbsp;[upnorthmedia](https://github.com/upnorthmedia)&nbsp;·&nbsp;[MIT](https://github.com/upnorthmedia/task-cycle-time/blob/47884a6058843687e66420e890ebdbb9f64018cb/LICENSE)&nbsp;·&nbsp;[Details](https://brennick.github.io/awesome-infinitary-panels/#panel-task-cycle-time)
+- [Usage by model](https://github.com/EirikHaughom/usage-by-model) - Tokens and estimated cost of each AI model you used, for a period you choose, and how much of your plan’s allowance is left. By&nbsp;[EirikHaughom](https://github.com/EirikHaughom)&nbsp;·&nbsp;[MIT](https://github.com/EirikHaughom/usage-by-model/blob/3fb0d3293278bfb0bd3afb697bf9c1a1d50659aa/LICENSE)&nbsp;·&nbsp;[Details](https://brennick.github.io/awesome-infinitary-panels/#panel-usage-by-model)
 - [Usage limits](https://github.com/m-moravcik/weekly-limits) - Each AI account’s limit windows, pay\-per\-use budgets, token counts and an optional spend row. By&nbsp;[m\-moravcik](https://github.com/m-moravcik)&nbsp;·&nbsp;[MIT](https://github.com/m-moravcik/weekly-limits/blob/3498e9df5a23c04d081205f3ead909345c8069a1/LICENSE)&nbsp;·&nbsp;[Details](https://brennick.github.io/awesome-infinitary-panels/#panel-weekly-limits)
 
 ## Computers
@@ -61,5 +62,5 @@ This is an unofficial list. A listing means the license and declared access were
 
 ## Footnotes
 
-- Last checked against [registry revision 0011183](https://github.com/infinitary-labs/infinitary-apps/tree/001118345158575929f65d3082d06caa171ef73d).
+- Last checked against [registry revision 9ee509c](https://github.com/infinitary-labs/infinitary-apps/tree/9ee509c2d7bc93921274ebffa96eb5492f883a11).
 - Summaries are written for this directory. Each panel belongs to its author under the license linked beside it. No pictures or panel code are copied here.

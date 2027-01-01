@@ -504,6 +504,23 @@
    "repositoryId": 1518965965
   },
   {
+   "id": "usage-by-model",
+   "kind": "panel",
+   "name": "Usage by model",
+   "description": "See the tokens and estimated cost of each AI model you used, for the period you choose, and how much of your plan's allowance is left.",
+   "author": "EirikHaughom",
+   "repository": "https://github.com/EirikHaughom/usage-by-model",
+   "license": "MIT",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "commit": "3fb0d3293278bfb0bd3afb697bf9c1a1d50659aa",
+     "listedOn": "2027-01-01"
+    }
+   ],
+   "repositoryId": 1520519418
+  },
+  {
    "id": "velocity",
    "kind": "panel",
    "name": "Velocity",
